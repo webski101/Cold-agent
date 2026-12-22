@@ -1,0 +1,90 @@
+{"t":298,"s":"---"}
+{"t":298,"s":"title: Vercel"}
+{"t":298,"s":"description: Vercel is the agentic infrastructure company. It is a cloud platform where developers and agents build, ship, and run AI agents and applications. Vercel is the team behind Next.js and AI SDK."}
+{"t":298,"s":"url: https://vercel.com"}
+{"t":298,"s":"last_updated: 2026-11-20"}
+{"t":298,"s":"---"}
+{"t":298,"s":"# Vercel"}
+{"t":298,"s":"> Vercel is the agentic infrastructure company. It is a cloud platform where developers and agents build, ship, and run AI agents and applications. Vercel is the team behind Next.js and AI SDK."}
+{"t":298,"s":"## Start here"}
+{"t":298,"s":"- [Set up Vercel in a coding agent](https://vercel.com/get-started.md): The agent setup playbook for the CLI, plugin, skills, and MCP."}
+{"t":298,"s":"- [llms.txt](https://vercel.com/llms.txt): The full index of vercel.com for agents."}
+{"t":298,"s":"- [Documentation](https://vercel.com/docs.md): Guides and reference for every Vercel product."}
+{"t":298,"s":"- [Pricing](https://vercel.com/pricing.md): Plans and usage pricing."}
+{"t":298,"s":"- [Enterprise](https://vercel.com/enterprise.md): The Enterprise plan, with SSO, audit logs, private networking, and 24/7 support. [Contact sales](https://vercel.com/contact/sales)."}
+{"t":298,"s":"## How agentic infrastructure works"}
+{"t":298,"s":"Deploy it, run it, and let agents keep improving it."}
+{"t":298,"s":"### 1. Deploy"}
+{"t":298,"s":"Push your website, agent, backend, or container to git, or tell Claude Code, Codex, Cursor, or OpenCode to ship it. Every part of Vercel works the same for you and your agents. Ship from the CLI, the dashboard, or any coding agent, and never think about the infrastructure underneath."}
+{"t":298,"s":"### 2. Run it, and pay only for what it uses"}
+{"t":298,"s":"Fluid compute runs your app and agents, and Sandbox runs the code they generate. Both pause Active CPU charges while code waits on model responses. AI Gateway routes model calls at provider token prices with no markup. Hobby plans include free monthly allowances, and Pro plans bill additional usage on demand."}
+{"t":298,"s":"### 3. Let agents keep improving it"}
+{"t":298,"s":"Vercel Agent can review and create pull requests when you ask it to, investigate production issues, and test generated code in sandboxes. It is read-only by default. Before it changes your deployments or settings, it presents a scoped plan and waits for your approval. Build your own agents with eve for everything else."}
+{"t":298,"s":"## For coding agents and AI tools"}
+{"t":298,"s":"Set up from a terminal:"}
+{"t":298,"s":"```bash"}
+{"t":298,"s":"# Deploy the current directory"}
+{"t":298,"s":"npm i -g vercel"}
+{"t":298,"s":"vercel login"}
+{"t":298,"s":"vercel"}
+{"t":298,"s":"# Plugin for Claude Code, Codex, Grok Build, Cursor, Copilot, Kimi Code"}
+{"t":298,"s":"npx plugins add vercel/vercel-plugin"}
+{"t":298,"s":"# Plugin for OpenCode"}
+{"t":298,"s":"opencode plugin add github:vercel/vercel-plugin"}
+{"t":298,"s":"# Skills for any other agent"}
+{"t":298,"s":"npx skills add vercel-labs/agent-skills"}
+{"t":298,"s":"# Let your agent manage projects, deployments, and logs"}
+{"t":298,"s":"npx -y add-mcp https://mcp.vercel.com -g"}
+{"t":298,"s":"# Route your agent's model calls through AI Gateway"}
+{"t":298,"s":"npx vercel ai-gateway setup"}
+{"t":298,"s":"```"}
+{"t":298,"s":"- [Vercel MCP server](https://vercel.com/docs/agent-resources/vercel-mcp.md): OAuth-authenticated tools for docs, projects, deployments, and logs, at `https://mcp.vercel.com`."}
+{"t":298,"s":"- [REST API](https://vercel.com/docs/rest-api.md) and its [OpenAPI description](https://vercel.com/openapi.json): Endpoints for projects, deployments, domains, and other account resources."}
+{"t":298,"s":"- [Vercel CLI](https://vercel.com/docs/cli.md): Deploy, inspect, and manage projects from a terminal."}
+{"t":298,"s":"- [Vercel Plugin](https://vercel.com/docs/agent-resources/vercel-plugin.md): Skills, commands, and specialist agents for the coding agents above."}
+{"t":298,"s":"- [Vercel Skills](https://vercel.com/docs/agent-resources/skills.md): Vercel-published skills for React and Next.js, AI SDK, deployment, and more, each with its install command. Machine-readable index: [agent-skills index](https://vercel.com/.well-known/agent-skills/index.json)."}
+{"t":298,"s":"- [Claim deployments]([REDACTED:claim-or-auth-url]): An agent deploys an app for a user, then transfers it to the user's own Vercel account."}
+{"t":298,"s":"- [AI Gateway model list](https://ai-gateway.vercel.sh/v1/models): Live JSON list of every model, with pricing. No API key needed."}
+{"t":298,"s":"- [Markdown access](https://vercel.com/docs/agent-resources/markdown-access.md): Add `.md` to a vercel.com URL, or request the usual URL with the HTTP header `Accept: text/markdown`."}
+{"t":298,"s":"## Products"}
+{"t":298,"s":"### Build with AI"}
+{"t":298,"s":"- [AI Gateway](https://vercel.com/docs/ai-gateway.md): Call 400+ models through one endpoint, with budgets, fallbacks, and no markup on token prices."}
+{"t":298,"s":"- [AI SDK](https://vercel.com/docs/ai-sdk.md): A TypeScript library for building AI agents and apps, with one API for models, tools, structured output, and streaming."}
+{"t":298,"s":"- [eve](https://vercel.com/docs/eve.md): Build durable backend agents with an open-source, filesystem-first framework."}
+{"t":298,"s":"- [Sandbox](https://vercel.com/docs/sandbox.md): Isolated microVMs for agent code, commands, and evals."}
+{"t":298,"s":"- [Workflows](https://vercel.com/docs/workflows.md): Run multi-step code that retries, waits for events, and resumes after crashes and deploys."}
+{"t":298,"s":"- [Connect](https://vercel.com/docs/connect.md): Give agents short-lived tokens for Slack, GitHub, and other services, without storing provider secrets."}
+{"t":298,"s":"- [Passport](https://vercel.com/docs/passport.md) (Enterprise): Put your company's identity provider in front of every agent, app, and deployment you ship."}
+{"t":298,"s":"- [Drives](https://vercel.com/docs/sandbox/concepts/drives.md): Storage you mount into a Sandbox, so an agent keeps its files between runs."}
+{"t":298,"s":"- [Agent harnesses](https://vercel.com/docs/agent-harnesses.md) (beta): Run Claude Code, Codex, OpenCode, and other harnesses on Vercel, and resume after a crash or redeploy."}
+{"t":298,"s":"- [MCP server hosting](https://vercel.com/docs/mcp.md): Deploy your own MCP servers so agents can call your APIs as tools."}
+{"t":298,"s":"- [Container Registry](https://vercel.com/docs/container-registry.md): Store container images and run them on Functions or Sandbox."}
+{"t":298,"s":"- [v0](https://v0.app/docs.md): Build web apps and agents from natural language."}
+{"t":298,"s":"### Build your app"}
+{"t":298,"s":"- [Frameworks](https://vercel.com/docs/frameworks.md): Deploy Next.js, Nuxt, SvelteKit, Astro, TanStack Start, and 40+ other frameworks, often with no configuration."}
+{"t":298,"s":"- [Functions](https://vercel.com/docs/functions.md): Run APIs, webhooks, and agent turns without managing servers, on [Fluid compute](https://vercel.com/docs/fluid-compute.md)."}
+{"t":298,"s":"- [Services](https://vercel.com/docs/services.md) (beta) and [Daemons](https://vercel.com/docs/daemons.md) (beta): Deploy APIs and always-on background workers in Node.js, Python, or Go with the frontend."}
+{"t":298,"s":"- [WebSockets](https://vercel.com/docs/functions/websockets.md): Keep a two-way connection open for realtime features such as chat and collaboration."}
+{"t":298,"s":"- [Queues](https://vercel.com/docs/queues.md) (beta): Process agent events and background work reliably."}
+{"t":298,"s":"- [Cron Jobs](https://vercel.com/docs/cron-jobs.md): Run scheduled jobs to automate recurring tasks."}
+{"t":298,"s":"- [Storage](https://vercel.com/docs/storage.md): Store files in Vercel Blob, runtime configuration in Global Config, and third-party databases from the Vercel Marketplace."}
+{"t":298,"s":"- [Integrations](https://vercel.com/docs/integrations.md): Connect databases, AI providers, CMSs, and logging tools from the Vercel Marketplace."}
+{"t":298,"s":"- [Routing Middleware](https://vercel.com/docs/routing-middleware.md): Run code before a request reaches your app, for example to check a session or assign an A/B test."}
+{"t":298,"s":"- [Incremental Static Regeneration](https://vercel.com/docs/incremental-static-regeneration.md): Regenerate pages on a schedule or on demand without a full rebuild."}
+{"t":298,"s":"- [Image Optimization](https://vercel.com/docs/image-optimization.md): Resize and convert images on demand and serve them from the CDN."}
+{"t":298,"s":"- [Microfrontends](https://vercel.com/docs/microfrontends.md): Serve several apps under one domain."}
+{"t":298,"s":"### Deploy and operate"}
+{"t":298,"s":"- [Deployments](https://vercel.com/docs/deployments.md): Deploy on every Git push. Each deployment gets a unique URL."}
+{"t":298,"s":"- [Environments](https://vercel.com/docs/deployments/environments.md): Manage local, preview, and production environments and their variables."}
+{"t":298,"s":"- [Rolling Releases](https://vercel.com/docs/rolling-releases.md) (Pro and Enterprise): Release a new deployment to some users before everyone."}
+{"t":298,"s":"- [Instant Rollback](https://vercel.com/docs/instant-rollback.md): Revert production to a previous deployment after a bad release."}
+{"t":298,"s":"- [CDN](https://vercel.com/docs/cdn.md): Caches content near visitors and routes requests for every deployment."}
+{"t":298,"s":"- [Domains](https://vercel.com/docs/domains.md): Buy and manage domains, with DNS and SSL certificates handled."}
+{"t":298,"s":"- [Observability](https://vercel.com/docs/observability.md): Monitor traffic, performance, and errors, with [tracing](https://vercel.com/docs/tracing.md), [alerts](https://vercel.com/docs/alerts.md), and [drains](https://vercel.com/docs/drains.md)."}
+{"t":298,"s":"- [Web Analytics](https://vercel.com/docs/analytics.md) and [Speed Insights](https://vercel.com/docs/speed-insights.md): Measure visitors, page traffic, and production performance."}
+{"t":298,"s":"- [Vercel Agent](https://vercel.com/docs/agent.md) (beta, Pro and Enterprise): Investigates production issues, reviews code, and suggests fixes, with human approval."}
+{"t":298,"s":"- [Feature Flags](https://vercel.com/docs/flags.md): Roll out changes safely with flags defined in code."}
+{"t":298,"s":"- [Toolbar](https://vercel.com/docs/vercel-toolbar.md): Comment, set feature flags, and check accessibility on preview deployments."}
+{"t":298,"s":"- [Drop](https://vercel.com/drop.md): Deploy a file, folder, or zip from the browser."}
+{"t":298,"s":"### Secure your app"}
+{"t":298,"s":"- [Web Application Firewall](https://vercel.com/docs/vercel-firewall/vercel-waf.md): Block attacks and unwanted traffic with custom rules, [rate limiting](https://vercel.com/docs/vercel-firewall/vercel-waf/rate-limiting.md), and managed rulesets. [DDoS mitigation](https://vercel.com/docs/vercel-firewall/ddos-mitigation.md) is always on, on every plan."}

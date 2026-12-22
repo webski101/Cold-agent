@@ -1,0 +1,65 @@
+{"t":161,"s":"---"}
+{"t":161,"s":"title: Deploying to Vercel Without Logging In"}
+{"t":161,"s":"description: Deploy to Vercel without an account using Vercel Drop or the CLI, then claim the project to keep it."}
+{"t":161,"s":"url: \"https://vercel.com/docs/deployments/deploy-without-logging-in\""}
+{"t":161,"s":"docs_index: /llms.txt"}
+{"t":161,"s":"lastUpdated: 2026-11-08"}
+{"t":161,"s":"navTitle: \"Deploy Without Logging In\""}
+{"t":161,"s":"related:"}
+{"t":161,"s":"  - /docs/drop"}
+{"t":161,"s":"  - /docs/cli/deploy"}
+{"t":161,"s":"  - /docs/cli/signup"}
+{"t":161,"s":"  - /docs/deployments/claim-deployments"}
+{"t":161,"s":"  - /docs/cli/login"}
+{"t":161,"s":"install_vercel_plugin: npx plugins add vercel/vercel-plugin"}
+{"t":161,"s":"search_with_vercel_cli: \"npx vercel@latest docs search \\\"<query>\\\"\""}
+{"t":161,"s":"search_kb_with_vercel_cli: \"npx vercel@latest kb search \\\"<query>\\\"\""}
+{"t":161,"s":"---"}
+{"t":161,"s":"> For an index of all documentation, see [/llms.txt](/llms.txt)."}
+{"t":161,"s":"You can deploy to Vercel without an account and get a live URL in one step. Both paths produce a temporary deployment. It runs in production, and it expires after a server-set period unless you claim it. Claiming transfers the project to your Vercel account so you can keep deploying it."}
+{"t":161,"s":"There are two ways to do this:"}
+{"t":161,"s":"- **[Vercel Drop](/docs/drop) in the browser.** Drag a file, folder, or `.zip` onto the page while logged out."}
+{"t":161,"s":"- **[`vercel deploy --temporary`](/docs/cli/deploy#temporary) from the CLI.** Deploy from the terminal with no credentials."}
+{"t":161,"s":"Neither path requires account setup before your first deploy, so a developer trying something out or an AI agent that needs to ship output can both get to a live URL right away."}
+{"t":161,"s":"## What a temporary deployment is"}
+{"t":161,"s":"A temporary deployment is a deployment created without logging in. It always goes to production, so the URL serves your deployment the same way a claimed project would."}
+{"t":161,"s":"Every temporary deployment expires. The expiry is set server-side and shown to you where you deploy. The CLI prints how long you have, and Vercel Drop shows a countdown. Once a temporary deployment expires, it is gone and can no longer be claimed."}
+{"t":161,"s":"> **Note:**"}
+{"t":161,"s":">"}
+{"t":161,"s":"> The claim link controls the project. Anyone with it can claim the project, so don't share it. The CLI states this directly when it prints the link: `Claim it to keep it live (don't share this link)`."}
+{"t":161,"s":"## Deploy with Vercel Drop"}
+{"t":161,"s":"Go to [vercel.com/drop](/drop) and drop a file, folder, or `.zip` while logged out. There is no signup step, no team prompt, and no project-name prompt. Vercel generates a project name and deploys immediately."}
+{"t":161,"s":"Accountless Drop supports static sites only. If Vercel detects a framework project, it asks you to sign up, because framework builds require an account. When you're signed in, Drop also builds framework projects. See [Vercel Drop](/docs/drop) for the full browser workflow."}
+{"t":161,"s":"Accountless drops have size limits:"}
+{"t":161,"s":"- No single file over 100 MB."}
+{"t":161,"s":"- No more than 1 GB total."}
+{"t":161,"s":"Larger drops require an account. Each accountless drop creates a new project."}
+{"t":161,"s":"When the deployment is ready, Vercel shows the live URL alongside a **Claim Project** button and a countdown to expiry. The claim link is available on that success page in the browser you deployed from."}
+{"t":161,"s":"## Deploy with the CLI"}
+{"t":161,"s":"Run `vercel deploy --temporary` with no credentials:"}
+{"t":161,"s":"```bash title=\"terminal\""}
+{"t":161,"s":"vercel deploy --temporary"}
+{"t":161,"s":"```"}
+{"t":161,"s":"The CLI builds the project locally first, so framework projects work on this path, then deploys the output to production. When the deployment is ready, the CLI prints the claim URL and how long until the deployment expires."}
+{"t":161,"s":"Until the temporary project expires, you can run `vercel deploy --temporary` again to redeploy it. Once it expires, you can't redeploy it as a temporary deployment. Create an account with [`vercel signup`](/docs/cli/signup), then run `vercel deploy` to deploy it again."}
+{"t":161,"s":"This path is not available in CI environments or in a directory already linked to a Vercel project. For every flag and option, see the [`vercel deploy` reference](/docs/cli/deploy#temporary)."}
+{"t":161,"s":"## Choosing a path"}
+{"t":161,"s":"Both paths target production, return a claim URL, and expire after a server-set period. They differ in where you work and what they support:"}
+{"t":161,"s":"|                  | Vercel Drop          | `vercel deploy --temporary`             |"}
+{"t":161,"s":"| ---------------- | -------------------- | --------------------------------------- |"}
+{"t":161,"s":"| Where you deploy | Browser              | Terminal                                |"}
+{"t":161,"s":"| Project type     | Static sites only    | Builds frameworks locally               |"}
+{"t":161,"s":"| Redeploys        | New project per drop | Same temporary project until it expires |"}
+{"t":161,"s":"## Claiming to keep your deployment"}
+{"t":161,"s":"Claiming transfers the project to your Vercel account so it stops counting down and stays live. Open the claim URL from the CLI output or the **Claim Project** button in Vercel Drop, then follow the steps in [Claim a temporary deployment](/docs/deployments/claim-deployments#claim-a-temporary-deployment)."}
+{"t":161,"s":"After claiming, log in to keep deploying the project. For CLI workflows, run [`vercel login`](/docs/cli/login)."}
+{"t":161,"s":"## Related"}
+{"t":161,"s":"- [Vercel Drop](/docs/drop) to deploy static sites and framework projects from the browser"}
+{"t":161,"s":"- [`vercel deploy` reference](/docs/cli/deploy#temporary) for all flags and options when deploying from the CLI"}
+{"t":161,"s":"- [Claim a temporary deployment](/docs/deployments/claim-deployments#claim-a-temporary-deployment) to transfer a temporary deployment to your account"}
+{"t":161,"s":"- [`vercel login`](/docs/cli/login) to authenticate the CLI after claiming"}
+{"t":161,"s":"- [Deployments](/docs/deployments) to understand how deployments work on Vercel"}
+{"t":161,"s":"---"}
+{"t":161,"s":"For a semantic overview of all documentation, see [/sitemap.md](/sitemap.md)"}
+{"t":161,"s":"For an index of all available documentation, see [/llms.txt](/llms.txt)"}
+{"t":163,"s":"For agent-facing discovery, including API and MCP surfaces, see [/agents.md](/agents.md)"}

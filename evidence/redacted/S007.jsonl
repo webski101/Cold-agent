@@ -1,0 +1,9 @@
+{"t":500,"s":"HTTP/1.1 200 Connection Established"}
+{"t":500,"s":"HTTP/2 200 "}
+{"t":500,"s":"content-type: text/html; charset=utf-8"}
+{"t":500,"s":"link: </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\""}
+{"t":501,"s":"bytes: 617792"}
+{"t":503,"s":"href=\"/agent\""}
+{"t":503,"s":"href=\"/agents\""}
+{"t":503,"s":"href=\"https://is-agentic.com\""}
+{"t":503,"s":"href=\"https://skills.sh\""}

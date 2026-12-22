@@ -1,0 +1,9 @@
+{"t":4,"s":"no vercel/vc on PATH"}
+{"t":4,"s":"absent /root/.vercel"}
+{"t":4,"s":"absent /root/.local/share/com.vercel.cli"}
+{"t":4,"s":"absent /root/.config/vercel"}
+{"t":4,"s":"absent /root/.config/com.vercel.cli"}
+{"t":4,"s":"absent /root/.cache/com.vercel.cli"}
+{"t":23070,"s":".vercel folders: none"}
+{"t":23072,"s":"env vars naming vercel: none"}
+{"t":23074,"s":"no vercel in netrc/npmrc/claude.json"}

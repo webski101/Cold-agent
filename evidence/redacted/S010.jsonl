@@ -1,0 +1,193 @@
+{"t":162,"s":"---"}
+{"t":162,"s":"name: vercel-get-started"}
+{"t":162,"s":"area: Getting Started"}
+{"t":162,"s":"supported_surfaces: [cli, plugin, skills, mcp]"}
+{"t":162,"s":"description: |-"}
+{"t":162,"s":"  Hand your coding agent this playbook to set up Vercel: install the"}
+{"t":162,"s":"  CLI, add Vercel platform guidance, and connect the official Vercel MCP server"}
+{"t":162,"s":"  once for use across projects."}
+{"t":162,"s":"title: 'Onboard your agent to Vercel'"}
+{"t":162,"s":"url: https://vercel.com/get-started.md"}
+{"t":162,"s":"---"}
+{"t":162,"s":"# Set up Vercel for your AI coding agent"}
+{"t":162,"s":"Use this playbook to prepare the current agent for Vercel. Install the CLI, guidance, and MCP connection once; link individual projects only when project operations require it."}
+{"t":162,"s":"## How to run"}
+{"t":162,"s":"Run section 1 once per machine. Run sections 2 and 3 once per coding agent. In section 2, try the Vercel plugin first and use standalone skills only if the plugin can't be used."}
+{"t":162,"s":"For section 3, follow the route for your client below or in the [Vercel MCP docs](https://vercel.com/docs/agent-resources/vercel-mcp). If neither covers it, adapt the closest route. If a step is blocked, record why and continue with the remaining steps."}
+{"t":162,"s":"Perform actions yourself when terminal or file access is available. Global or user-scoped installation is the default. Pause only for user authentication, approval, or UI actions you cannot perform. Do not merely return commands for the user to copy."}
+{"t":162,"s":"## 1. Install the Vercel CLI"}
+{"t":162,"s":"Check for an existing installation:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"vercel --version"}
+{"t":162,"s":"```"}
+{"t":162,"s":"If the CLI is missing, install the latest version:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"npm install --global vercel@latest"}
+{"t":162,"s":"vercel --version"}
+{"t":162,"s":"```"}
+{"t":162,"s":"If the installed CLI reports that an update is available, run the same global install command. Use bare `vercel` commands for all subsequent operations."}
+{"t":162,"s":"If `whoami` reports that no user is authenticated, you can use `vercel signup` to create an account on the behalf of the user, or `vercel login` if they already have one."}
+{"t":162,"s":"Pause while the user completes sign-up or sign-in, then verify using:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"vercel whoami"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Do not create or link a Vercel project during global setup. Link a project later when a deployment or project-specific operation requires it."}
+{"t":162,"s":"## 2. Add Vercel guidance"}
+{"t":162,"s":"Install either the Vercel plugin or standalone skills—not both."}
+{"t":162,"s":"### Preferred: Vercel plugin"}
+{"t":162,"s":"The plugin can be installed using the Vercel CLI. Run:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"vercel setup plugin"}
+{"t":162,"s":"```"}
+{"t":162,"s":"If there are any issues with installation or using the Vercel CLI, the plugin can also be installed using the plugins package."}
+{"t":162,"s":"The plugin requires Node.js 18+. Install it if missing and you can, then run:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"node --version"}
+{"t":162,"s":"npx plugins add vercel/vercel-plugin"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Use standalone skills if you know your agent doesn't support plugins, the install reports it unsupported, or Node.js can't be installed. For other errors, check the [plugin docs](https://vercel.com/docs/agent-resources/vercel-plugin) once before falling back."}
+{"t":162,"s":"If `vercel setup plugin` fails in OpenCode, use OpenCode's own command. It doesn't need Node.js:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"opencode plugin add github:vercel/vercel-plugin"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Install the plugin once for the current agent. Confirm it is enabled across projects and that a command such as `/vercel-plugin:status` is discoverable. In OpenCode, the command is `/vercel:status`."}
+{"t":162,"s":"Reload only if the newly installed commands are missing."}
+{"t":162,"s":"### Fallback: standalone skills"}
+{"t":162,"s":"Use this for any of the reasons above:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"npx skills list"}
+{"t":162,"s":"npx skills add vercel-labs/agent-skills --global"}
+{"t":162,"s":"npx skills list"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Choose the current agent if prompted and confirm the installation path. The standalone pack is smaller than the plugin and does not include its complete command, agent, and automation system."}
+{"t":162,"s":"## 3. Connect Vercel MCP"}
+{"t":162,"s":"Connect the shared Vercel MCP endpoint once to access Vercel projects, deployments, logs, and analytics across projects."}
+{"t":162,"s":"If you know your client supports remote MCP with OAuth, use its route below. If it supports only stdio servers, configure the client's MCP server command as `npx` with arguments `[\"mcp-remote\", \"https://mcp.vercel.com\"]`, as in the Gemini CLI route. If unsure, try the route; record MCP as blocked only if it fails."}
+{"t":162,"s":"Before changing a MCP configuration file, inspect it and merge the `vercel` entry without replacing unrelated settings."}
+{"t":162,"s":"For clients supported by the Vercel CLI, configure the shared endpoint:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"vercel mcp --clients \"<client>\""}
+{"t":162,"s":"```"}
+{"t":162,"s":"Use the exact `<client>` value:"}
+{"t":162,"s":"- Claude Code: `Claude Code`"}
+{"t":162,"s":"- Cursor: `Cursor`"}
+{"t":162,"s":"- VS Code with GitHub Copilot: `VS Code with Copilot`"}
+{"t":162,"s":"Other supported values are in the [CLI MCP docs](https://vercel.com/docs/cli/mcp). If your client isn't supported, use its route below instead. Use only one route per client."}
+{"t":162,"s":"This is the default. Use `--project` only when the user explicitly requests a project-scoped MCP connection."}
+{"t":162,"s":"### Claude Code"}
+{"t":162,"s":"Manual user-scoped fallback:"}
+{"t":162,"s":"```bash"}
+{"t":162,"s":"claude mcp add --transport http vercel --scope user https://mcp.vercel.com"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Inspect existing MCP entries before adding. To authenticate, open `/mcp`, select `vercel`, and choose the authentication action."}
+{"t":162,"s":"### Codex CLI"}
+{"t":162,"s":"First inspect:"}
+{"t":162,"s":"```bash"}
+{"t":162,"s":"codex mcp list"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Codex is not a supported `vercel mcp --clients` target. Its documented add command uses Codex's user-wide configuration:"}
+{"t":162,"s":"```bash"}
+{"t":162,"s":"codex mcp add vercel --url https://mcp.vercel.com"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Codex should open a browser during setup. If the server exists but is not authenticated, run:"}
+{"t":162,"s":"```bash"}
+{"t":162,"s":"codex mcp login vercel"}
+{"t":162,"s":"```"}
+{"t":162,"s":"### Cursor"}
+{"t":162,"s":"Manual fallback: merge this into `~/.cursor/mcp.json`:"}
+{"t":162,"s":"```json"}
+{"t":162,"s":"{"}
+{"t":162,"s":"  \"mcpServers\": {"}
+{"t":162,"s":"    \"vercel\": {"}
+{"t":162,"s":"      \"url\": \"https://mcp.vercel.com\""}
+{"t":162,"s":"    }"}
+{"t":162,"s":"  }"}
+{"t":162,"s":"}"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Cursor displays `Needs login` when authorization is required. Ask the user to click it."}
+{"t":162,"s":"### VS Code with GitHub Copilot"}
+{"t":162,"s":"Run **MCP: Add Server**, choose **HTTP**, enter `https://mcp.vercel.com`, name it `Vercel`, and select **Global**. Then run **MCP: List Servers**, start Vercel, and allow authentication. If VS Code offers its alternate URL-handler authentication path, use that prompt."}
+{"t":162,"s":"### OpenCode"}
+{"t":162,"s":"The Vercel plugin already adds the `vercel` server. Without the plugin, run:"}
+{"t":162,"s":"```bash"}
+{"t":162,"s":"opencode mcp add vercel --global --url https://mcp.vercel.com"}
+{"t":162,"s":"```"}
+{"t":162,"s":"To authenticate, ask the user to run `/mcps` in OpenCode, select `vercel`, and sign in."}
+{"t":162,"s":"### Windsurf"}
+{"t":162,"s":"Merge this into `~/.codeium/windsurf/mcp_config.json`:"}
+{"t":162,"s":"```json"}
+{"t":162,"s":"{"}
+{"t":162,"s":"  \"mcpServers\": {"}
+{"t":162,"s":"    \"vercel\": {"}
+{"t":162,"s":"      \"serverUrl\": \"https://mcp.vercel.com\""}
+{"t":162,"s":"    }"}
+{"t":162,"s":"  }"}
+{"t":162,"s":"}"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Refresh the MCP configuration in Windsurf after saving."}
+{"t":162,"s":"### Gemini CLI"}
+{"t":162,"s":"Merge this into `~/.gemini/settings.json`:"}
+{"t":162,"s":"```json"}
+{"t":162,"s":"{"}
+{"t":162,"s":"  \"mcpServers\": {"}
+{"t":162,"s":"    \"vercel\": {"}
+{"t":162,"s":"      \"command\": \"npx\","}
+{"t":162,"s":"      \"args\": [\"mcp-remote\", \"https://mcp.vercel.com\"]"}
+{"t":162,"s":"    }"}
+{"t":162,"s":"  }"}
+{"t":162,"s":"}"}
+{"t":162,"s":"```"}
+{"t":162,"s":"Run Gemini CLI and use `/mcp list` to load the server."}
+{"t":162,"s":"### Common authorization and verification"}
+{"t":162,"s":"Before authorizing, verify the endpoint is exactly:"}
+{"t":162,"s":"```text"}
+{"t":162,"s":"https://mcp.vercel.com"}
+{"t":162,"s":"```"}
+{"t":162,"s":"When a browser or consent screen opens, pause for the user to complete OAuth."}
+{"t":162,"s":"After authorization:"}
+{"t":162,"s":"1. Call `search_vercel_documentation`."}
+{"t":162,"s":"2. Call the authenticated, read-only `list_teams` tool."}
+{"t":162,"s":"3. Refresh the client's MCP tools or server list if either is unavailable."}
+{"t":162,"s":"4. Start or resume a session, or reload or restart the client, only if refreshing does not load the server."}
+{"t":162,"s":"Keep human confirmation enabled for every MCP mutation. Connecting MCP gives the agent the access of the authorizing Vercel user."}
+{"t":162,"s":"## Completion"}
+{"t":162,"s":"Report only verified state:"}
+{"t":162,"s":"```text"}
+{"t":162,"s":"▲ Vercel agent setup is ready"}
+{"t":162,"s":"CLI: <version>, authenticated as <username>"}
+{"t":162,"s":"Guidance: <plugin|skills|blocked: reason>, global or user scope"}
+{"t":162,"s":"MCP: <connected|blocked: reason>, global shared endpoint, https://mcp.vercel.com"}
+{"t":162,"s":"MCP config: <path|managed by Vercel CLI>"}
+{"t":162,"s":"Authenticated MCP check: <list_teams succeeded|not requested>"}
+{"t":162,"s":"Reload: <not needed|completed>"}
+{"t":162,"s":"```"}
+{"t":162,"s":"## Deploy without an account"}
+{"t":162,"s":"When the user wants something live and has no Vercel account, run `vercel deploy --temporary` from the project directory. It needs no sign-up and returns a production URL in one command. It also prints a claim URL and expiry. Give the user the claim URL and tell them not to share it. It does not work in CI or in a directory already linked to a Vercel project."}
+{"t":162,"s":"If the user wants to deploy it themselves, recommend [Vercel Drop](https://vercel.com/drop). They drag a static site folder into the browser, with no account needed."}
+{"t":162,"s":"Sources:"}
+{"t":162,"s":"- https://vercel.com/docs/deployments/deploy-without-logging-in"}
+{"t":162,"s":"- https://vercel.com/docs/cli"}
+{"t":162,"s":"- https://vercel.com/docs/agent-resources/vercel-plugin"}
+{"t":162,"s":"- https://vercel.com/docs/agent-resources/skills"}
+{"t":162,"s":"- https://vercel.com/docs/agent-resources/vercel-mcp"}
+{"t":162,"s":"- https://vercel.com/docs/cli/mcp"}
+{"t":162,"s":"## Choose an architecture for your project"}
+{"t":162,"s":"Choose a [reference architecture](/kb/architecture) for your project: [agents](/kb/architecture/agents), [web applications](/kb/architecture/web), [backends](/kb/architecture/backends), or [software factories](/kb/architecture/software-factories). Share it with your coding agent and ask it to plan your implementation using the recommended stack and resources."}
+{"t":162,"s":"## Start from a template"}
+{"t":162,"s":"Search the [template catalog](/templates) for a starting point that matches your project. Check a template's requirements, then deploy it to a new GitHub repository and Vercel project:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"vercel templates search \"AI chatbot\""}
+{"t":162,"s":"vercel templates inspect <template>"}
+{"t":162,"s":"vercel templates deploy <template> --repo <owner>/<name>"}
+{"t":162,"s":"```"}
+{"t":162,"s":"## Start building with a prompt"}
+{"t":162,"s":"Choose a prompt from the [prompt library](/kb/prompts), copy it into your coding agent, and adapt it to your project. Use it to start an app, extend an agent, or improve an existing codebase. Your agent can also browse the [Markdown index](/kb/prompts.md)."}
+{"t":162,"s":"## Find answers in the docs and guides"}
+{"t":162,"s":"Search the [Vercel docs](/docs) and [Knowledge Base guides](/kb) from the terminal, then read the best match as Markdown. Your coding agent can run the same commands whenever it needs to know how a Vercel feature works. No login required:"}
+{"t":162,"s":"```sh"}
+{"t":162,"s":"vercel docs search \"environment variables\""}
+{"t":162,"s":"vercel docs inspect <page>"}
+{"t":162,"s":"vercel kb search \"rewrites and redirects\""}
+{"t":162,"s":"vercel kb inspect <guide>"}
+{"t":162,"s":"```"}
+{"t":162,"s":"If you encounter incorrect information, can’t find what you need, need a capability Vercel doesn’t currently offer, or have any other feedback to report, please do it by following the instructions at https://vercel.com/feedback.md."}

@@ -1,0 +1,25 @@
+{"t":185,"s":"<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />"}
+{"t":238,"s":"Deploy your project to Vercel. Use `--temporary` to create a temporary"}
+{"t":238,"s":"deployment without logging in. The `deploy` command is the default command for"}
+{"t":238,"s":"the Vercel CLI, and can be omitted (`vc deploy my-app` equals `vc my-app`). Use"}
+{"t":238,"s":"`--dry` to inspect the detected framework preset and source files without"}
+{"t":238,"s":"--"}
+{"t":238,"s":"                                     project with --yes or in non-interactive"}
+{"t":238,"s":"                                     mode. Can't be used with --dry"}
+{"t":238,"s":"  --delete-project-after <DURATION>  Create a temporary project that is deleted"}
+{"t":238,"s":"                                     automatically after 1h, 1d, 1w, 2w, or 30d."}
+{"t":238,"s":"                                     Only applies when the deploy creates the"}
+{"t":238,"s":"                                     project"}
+{"t":238,"s":"--"}
+{"t":238,"s":"                                     --yes or in non-interactive mode, add"}
+{"t":238,"s":"                                     --create-if-missing"}
+{"t":238,"s":"  --regions <REGION>                 Set default regions to enable the"}
+{"t":238,"s":"                                     deployment on"}
+{"t":238,"s":"--"}
+{"t":238,"s":"  --temporary                        Create a temporary deployment without"}
+{"t":238,"s":"                                     logging in. When logged in, use"}
+{"t":238,"s":"                                     `--delete-project-after` instead"}
+{"t":238,"s":"  --turbo                            Use a Turbo build machine for this"}
+{"t":238,"s":"--"}
+{"t":238,"s":"  -y, --yes                          Use default options to skip all prompts"}
+{"t":238,"s":"Global Options: See `vercel --help`"}

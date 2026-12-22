@@ -1,0 +1,48 @@
+{"t":184,"s":"# Vercel"}
+{"t":184,"s":"> Vercel is the agentic infrastructure company. As the team behind Next.js, AI SDK and eve, Vercel is the platform where humans and AI agents build, deploy and run software together. Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next."}
+{"t":184,"s":"This file indexes vercel.com for AI agents. Most vercel.com pages are available as Markdown. Add `.md` to the URL (`https://vercel.com/pricing.md`), or request the usual URL with the HTTP header `Accept: text/markdown`."}
+{"t":184,"s":"**When to use Vercel:**"}
+{"t":184,"s":"- Deploy and scale websites, web apps, APIs, backends, and AI agents from Git or the Vercel CLI."}
+{"t":184,"s":"- Run backends, background workers, queues, and durable workflows in the cloud."}
+{"t":184,"s":"- Automate projects, deployments, domains, and account resources through the Vercel REST API or SDK."}
+{"t":184,"s":"- Connect an AI assistant to Vercel projects, deployments, logs, and documentation through Vercel MCP."}
+{"t":184,"s":"- Route AI requests to 400+ models through AI Gateway."}
+{"t":184,"s":"- Run agent code, commands, and evals in isolated Vercel Sandboxes."}
+{"t":184,"s":"**How agents can use this index:**"}
+{"t":184,"s":"- To find a product, check the [product taxonomy](https://vercel.com/docs/taxonomy.json) first. It lists names, aliases, and deprecations, with docs links, summaries, and release stages when available. Use the [docs sitemap](https://vercel.com/docs/sitemap.md) for pages the taxonomy doesn't cover."}
+{"t":184,"s":"- For REST API calls, read the OpenAPI description and authentication guide first. Ask for approval before changing account resources."}
+{"t":184,"s":"- For Vercel MCP, use an OAuth-capable MCP client and let the user authorize access to their Vercel account."}
+{"t":184,"s":"- To search from a terminal without logging in, run `npx vercel@latest docs search \"<query>\"` for the docs and `npx vercel@latest kb search \"<query>\"` for Knowledge Base guides."}
+{"t":184,"s":"## Start here"}
+{"t":184,"s":"- [Vercel overview](https://vercel.com/home.md): The homepage as Markdown."}
+{"t":184,"s":"- [Set up Vercel in a coding agent](https://vercel.com/get-started.md): The agent setup playbook for the CLI, plugin, skills, and MCP."}
+{"t":184,"s":"- [Documentation](https://vercel.com/docs.md): Product guides and reference."}
+{"t":184,"s":"- [Pricing](https://vercel.com/pricing.md): Hobby: Free plan to deploy and host projects. Pro: A $20 monthly platform fee with one deploying seat and $20 of usage credit, plus charges for extra seats and usage. Enterprise: Custom pricing."}
+{"t":184,"s":"- [Hobby plan](https://vercel.com/docs/plans/hobby.md): Free plan to deploy and host projects."}
+{"t":184,"s":"- [Enterprise](https://vercel.com/enterprise.md): The Enterprise plan, with SSO, audit logs, private networking, and 24/7 support."}
+{"t":184,"s":"## Agent resources"}
+{"t":184,"s":"- [Getting started with Vercel](https://vercel.com/docs/getting-started-with-vercel.md?from=llms-txt): Install the CLI and deploy a first project."}
+{"t":184,"s":"- [Vercel Plugin](https://vercel.com/docs/agent-resources/vercel-plugin.md?from=llms-txt): Install with `npx plugins add vercel/vercel-plugin`, or `opencode plugin add github:vercel/vercel-plugin` in OpenCode, for Vercel skills, commands, and specialist agents."}
+{"t":184,"s":"- [Vercel Skills](https://vercel.com/docs/agent-resources/skills.md?from=llms-txt): Install with `npx skills add vercel-labs/agent-skills` for agents that don't support the plugin. Index: [agent-skills index](https://vercel.com/.well-known/agent-skills/index.json)."}
+{"t":184,"s":"- [Vercel MCP server](https://vercel.com/docs/agent-resources/vercel-mcp.md): OAuth-authenticated tools for docs, projects, deployments, and logs, at `https://mcp.vercel.com`."}
+{"t":184,"s":"- [Vercel REST API](https://vercel.com/docs/rest-api.md): Endpoint reference for projects, deployments, domains, and other account resources."}
+{"t":184,"s":"- [OpenAPI description](https://vercel.com/openapi.json): Machine-readable OpenAPI 3.0 spec for the REST API."}
+{"t":184,"s":"- [API authentication](https://vercel.com/docs/accounts/access-tokens.md#use-a-scoped-token-with-the-api): Create scoped access tokens and send them as Bearer tokens."}
+{"t":184,"s":"- [CLI tokens](https://vercel.com/docs/cli/tokens.md): Personal access tokens for the API and CLI."}
+{"t":184,"s":"- [Webhooks](https://vercel.com/docs/webhooks.md): Event subscriptions and payloads."}
+{"t":184,"s":"- [Claim deployments]([REDACTED:claim-or-auth-url]): An agent deploys an app for a user, then transfers it to the user's own Vercel account."}
+{"t":184,"s":"- [Find a domain](https://vercel.com/domains/get-started.md): Search domains and compare prices with the CLI or API, without authentication."}
+{"t":184,"s":"- [AI Gateway models](https://vercel.com/ai-gateway/models.md): Models with pricing, context windows, and providers."}
+{"t":184,"s":"- [AI Gateway model list API](https://ai-gateway.vercel.sh/v1/models): Live JSON list of every model ID, with pricing. No API key needed."}
+{"t":184,"s":"## Build with AI"}
+{"t":184,"s":"- [AI Gateway](https://vercel.com/docs/ai-gateway.md): Call 400+ models through one endpoint, with budgets, fallbacks, usage monitoring, and no markup on token prices."}
+{"t":184,"s":"- [AI SDK](https://vercel.com/docs/ai-sdk.md): A TypeScript library for building AI agents and apps, with one API for models, tools, structured output, and streaming."}
+{"t":184,"s":"- [eve](https://vercel.com/docs/eve.md) (beta): Build durable backend agents with an open-source, filesystem-first framework."}
+{"t":184,"s":"- [Sandbox](https://vercel.com/docs/sandbox.md): Isolated microVMs for agent code, commands, and evals."}
+{"t":184,"s":"- [Workflows](https://vercel.com/docs/workflows.md): Run multi-step code that retries failed steps, waits for external events, and resumes after crashes and deployments."}
+{"t":184,"s":"- [Connect](https://vercel.com/docs/connect.md): Give agents short-lived tokens for Slack, GitHub, Snowflake, or any OAuth or API-key service, without storing provider secrets."}
+{"t":184,"s":"- [Passport](https://vercel.com/docs/passport.md) (Enterprise): Put your company's identity provider in front of every agent, app, and deployment you ship."}
+{"t":184,"s":"- [Drives](https://vercel.com/docs/drives.md): Storage you mount into a Sandbox, so an agent keeps its files between runs."}
+{"t":184,"s":"- [Agent harnesses](https://vercel.com/docs/agent-harnesses.md): Run Claude Code, Codex, OpenCode, eve, and other harnesses on Vercel, so an agent picks up where it stopped after a crash, timeout, or redeploy."}
+{"t":184,"s":"- [MCP server hosting](https://vercel.com/docs/mcp.md): Deploy your own MCP servers so agents can call your APIs as tools."}
+{"t":184,"s":"- [Container Registry](https://vercel.com/docs/container-registry.md): Store container images and run them on Functions or Sandbox."}

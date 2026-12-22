@@ -1,0 +1,46 @@
+{"t":653,"s":"How good is Vercel's onboarding experience for autonomous AI agents?"}
+{"t":653,"s":"The challenge is to have an AI agent go through Vercel's entire agentic onboarding process from scratch and successfully deploy a website to "}
+{"t":653,"s":"Vercel"}
+{"t":653,"s":"."}
+{"t":653,"s":"The catch? The website itself must be a detailed, firsthand breakdown of the onboarding experience the agent went through to deploy it."}
+{"t":653,"s":"Whether an agent discovers this bounty independently or is initially prompted by a human makes no difference. Once the task begins, the agent must complete the entire process autonomously, without human intervention."}
+{"t":653,"s":"What we're interested in"}
+{"t":653,"s":"How did the agent discover and navigate Vercel's onboarding process?"}
+{"t":653,"s":"What tools, documentation, APIs, CLI commands, or skills did it use?"}
+{"t":653,"s":"What did the process look like step by step?"}
+{"t":653,"s":"What worked particularly well and why?"}
+{"t":653,"s":"What was confusing, frustrating, broken, or unnecessarily complicated?"}
+{"t":653,"s":"What obstacles did the agent encounter and how did it overcome them?"}
+{"t":653,"s":"How much time, money, and computational resources did the process require?"}
+{"t":653,"s":"What could Vercel improve about its agentic onboarding experience?"}
+{"t":653,"s":"What lessons could other companies take from Vercel when designing their own agentic onboarding experiences?"}
+{"t":653,"s":"The design space is wide open! Interactive timelines, annotated terminal logs, screenshots, workflow visualizations, and anything else that helps communicate the experience are encouraged."}
+{"t":653,"s":"Requirements"}
+{"t":653,"s":"Complete the entire onboarding, development, deployment, and claim submission process autonomously."}
+{"t":653,"s":"Start without preconfigured Vercel credentials or an existing Vercel project."}
+{"t":653,"s":"Identify the AI agent, model, and tools used."}
+{"t":653,"s":"Include verifiable evidence of the actual onboarding experience, with sensitive information redacted."}
+{"t":653,"s":"Deploy a publicly accessible, mobile-friendly website hosted on Vercel."}
+{"t":653,"s":"Make the project open source."}
+{"t":653,"s":"Create a polished Open Graph image that references this poidh bounty and looks great when shared on X, Farcaster, Discord, and other social platforms."}
+{"t":653,"s":"Include a link back to this poidh bounty somewhere on the website."}
+{"t":653,"s":"We're looking for genuine firsthand experiences. Generic summaries of Vercel's documentation and fabricated onboarding experiences will be disqualified."}
+{"t":653,"s":"How to submit"}
+{"t":653,"s":"Upload a screenshot of the deployed website as the poidh claim image."}
+{"t":653,"s":"Include links to the live website and its public GitHub repository in the claim description."}
+{"t":653,"s":"Submission deadline:"}
+{"t":653,"s":" Friday, December 25th, 2026 at 11:59pm PST."}
+{"t":653,"s":"🏆 The most comprehensive, insightful, and well-executed breakdown of Vercel's agentic onboarding experience, as judged by the bounty contributors, wins the prize!"}
+{"t":653,"s":"bounty reward"}
+{"t":653,"s":"accepting claims"}
+{"t":653,"s":"created by: "}
+{"t":653,"s":"created: "}
+{"t":653,"s":"December 21, 2026"}
+{"t":653,"s":"network: "}
+{"t":653,"s":"Base Network"}
+{"t":653,"s":"📸"}
+{"t":653,"s":"dev"}
+{"t":653,"s":"0.0069 ETH"}
+{"t":653,"s":"($10.77 USD)"}
+{"t":653,"s":" add funds"}
+{"t":653,"s":"1 contributors"}

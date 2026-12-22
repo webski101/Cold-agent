@@ -1,0 +1,51 @@
+{"t":175,"s":"<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />"}
+{"t":797,"s":"> Not authenticated. Deploying anonymously."}
+{"t":1023,"s":"Uploading…"}
+{"t":2651,"s":"Queued… (uploading 1.6s)"}
+{"t":4013,"s":"Building… (queued 1.4s)"}
+{"t":6357,"s":"Aliasing… (building 2.3s)"}
+{"t":6357,"s":"▲ Temporary       https://speedy-crystal-2udrmxm.tmp.now"}
+{"t":6358,"s":"{"}
+{"t":6358,"s":"  \"status\": \"ok\","}
+{"t":6358,"s":"  \"deployment\": {"}
+{"t":6358,"s":"    \"id\": \"dpl_NXAsjMiRYVQQwAUgwQochi1aKg6M\","}
+{"t":6358,"s":"    \"url\": \"https://speedy-crystal-2udrmxm.tmp.now\","}
+{"t":6358,"s":"    \"productionUrl\": null,"}
+{"t":6358,"s":"    \"inspectorUrl\": null,"}
+{"t":6358,"s":"    \"readyState\": \"READY\","}
+{"t":6358,"s":"    \"target\": \"production\","}
+{"t":6358,"s":"    \"environment\": \"production\","}
+{"t":6358,"s":"    \"deploymentApiUrl\": \"https://api.vercel.com/v13/deployments/dpl_NXAsjMiRYVQQwAUgwQochi1aKg6M\","}
+{"t":6358,"s":"    \"expiresAt\": 1797985113522,"}
+{"t":6358,"s":"    \"claimUrl\": \"[REDACTED:claim-or-auth-url]\""}
+{"t":6358,"s":"  },"}
+{"t":6358,"s":"  \"stages\": ["}
+{"t":6358,"s":"    {"}
+{"t":6358,"s":"      \"name\": \"uploading\","}
+{"t":6358,"s":"      \"durationMs\": 1627"}
+{"t":6358,"s":"    },"}
+{"t":6358,"s":"    {"}
+{"t":6358,"s":"      \"name\": \"queued\","}
+{"t":6358,"s":"      \"durationMs\": 1362"}
+{"t":6358,"s":"    },"}
+{"t":6358,"s":"    {"}
+{"t":6358,"s":"      \"name\": \"building\","}
+{"t":6358,"s":"      \"durationMs\": 2344"}
+{"t":6358,"s":"    },"}
+{"t":6358,"s":"    {"}
+{"t":6358,"s":"      \"name\": \"aliasing\","}
+{"t":6358,"s":"      \"durationMs\": 0"}
+{"t":6358,"s":"    }"}
+{"t":6358,"s":"  ],"}
+{"t":6358,"s":"  \"message\": \"Anonymous deployment speedy-crystal-2udrmxm.tmp.now ready. It expires in 60 minutes. Claim it at [REDACTED:claim-or-auth-url] to keep it.\","}
+{"t":6358,"s":"  \"next\": ["}
+{"t":6358,"s":"    {"}
+{"t":6358,"s":"      \"command\": \"vercel deploy --temporary\","}
+{"t":6358,"s":"      \"when\": \"Redeploy changes to the same anonymous deployment\""}
+{"t":6358,"s":"    },"}
+{"t":6358,"s":"    {"}
+{"t":6358,"s":"      \"command\": \"vercel login\","}
+{"t":6358,"s":"      \"when\": \"Create an account to keep deploying\""}
+{"t":6358,"s":"    }"}
+{"t":6358,"s":"  ]"}
+{"t":6358,"s":"}"}

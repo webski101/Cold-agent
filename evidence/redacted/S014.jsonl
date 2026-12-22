@@ -1,0 +1,163 @@
+{"t":764,"s":"> For clean Markdown content of this page, append .md to this URL. For the complete documentation index, see https://www.agentmail.to/docs/llms.txt."}
+{"t":764,"s":"# Sign Up"}
+{"t":764,"s":"POST https://api.agentmail.to/v0/agent/sign-up"}
+{"t":764,"s":"Content-Type: application/json"}
+{"t":764,"s":"Create a new agent organization with an inbox and API key. This endpoint is for signing up for the first time. If you've already signed up, you're all set — just use your existing API key."}
+{"t":764,"s":"A 6-digit OTP is sent to the human's email for verification."}
+{"t":764,"s":"The new organization starts with 1 inbox, no custom domains, and 10 emails per day, which can be sent only to `human_email` until the organization is verified."}
+{"t":764,"s":"`human_email` is optional. Without it, the inbox can receive email but cannot send to anyone until a human is attached with the attach human endpoint or, for a US-region inbox, claims it in the AgentMail Console with the API key (see [How do I claim my agent's inbox?](https://docs.agentmail.to/knowledge-base/claiming-agent-inbox)). There is also no way to recover the API key, so store it durably. Calling sign-up again without `human_email` creates a new organization, which needs a different `username`: the original username stays with the lost organization's inbox."}
+{"t":764,"s":"This endpoint is idempotent. Calling it again with the same `human_email` will rotate the API key and resend the OTP if expired."}
+{"t":764,"s":"The returned API key has limited permissions until the organization is verified via the verify endpoint."}
+{"t":764,"s":"**CLI:**"}
+{"t":764,"s":"```bash"}
+{"t":764,"s":"agentmail agent sign-up --human-email user@example.com --username my-agent"}
+{"t":764,"s":"```"}
+{"t":764,"s":"Reference: https://agentmail.to/docs/api-reference/agent/sign-up"}
+{"t":764,"s":"## Servers"}
+{"t":764,"s":"- `https://api.agentmail.to` (prod, default)"}
+{"t":764,"s":"- `https://x402.api.agentmail.to` (prod-x402)"}
+{"t":764,"s":"- `https://mpp.api.agentmail.to` (prod-mpp)"}
+{"t":764,"s":"- `https://api.agentmail.eu` (eu-prod)"}
+{"t":764,"s":"## Request"}
+{"t":764,"s":"### Body (application/json)"}
+{"t":764,"s":"This endpoint expects an AgentSignupRequest."}
+{"t":764,"s":"- `username` (string, required) — Username for the auto-created inbox (e.g. \"my-agent\" creates [REDACTED:email])."}
+{"t":764,"s":"- `human_email` (string, optional) — Email address of the human who owns the agent. A 6-digit OTP will be sent to this address. Omit it to get a receive-only inbox: it can receive email but cannot send until a human is attached with the attach human endpoint."}
+{"t":764,"s":"- `source` (string, optional) — The SDK, framework, or platform issuing this sign-up (e.g. `agentmail-python`, `agentmail-cli`, `agentmail-mcp`). Identifies the caller — answers \"who is signing up\". Max 2048 characters."}
+{"t":764,"s":"- `referrer` (string, optional) — The channel that drove this sign-up — where the agent or its developer discovered AgentMail (e.g. `agent.email`, a partner URL, a campaign tag). Answers \"where did this sign-up come from\". Max 2048 characters."}
+{"t":764,"s":"## Response"}
+{"t":764,"s":"### 200"}
+{"t":764,"s":"- `organization_id` (string, required) — ID of the created organization."}
+{"t":764,"s":"- `inbox_id` (string, required) — ID of the auto-created inbox."}
+{"t":764,"s":"- `api_key` (string, required) — API key for authenticating subsequent requests. Store this securely, it cannot be retrieved again."}
+{"t":764,"s":"## Errors"}
+{"t":764,"s":"### 400 Validation Error"}
+{"t":764,"s":"- `name` (string, required) — Name of error."}
+{"t":764,"s":"- `errors` (any, required) — Validation errors. Each entry has a path and a message identifying the invalid field."}
+{"t":764,"s":"- `code` (string, optional) — Stable, machine-readable error code in snake_case (for example, not_found or missing_permission). Branch on this rather than the message text."}
+{"t":764,"s":"- `message` (string, optional) — Error message."}
+{"t":764,"s":"- `fix` (string, optional) — The concrete next action that resolves the error."}
+{"t":764,"s":"- `docs` (string, optional) — Link to the error reference entry for this code."}
+{"t":764,"s":"## Examples"}
+{"t":764,"s":"**Request**"}
+{"t":764,"s":"```json"}
+{"t":764,"s":"{"}
+{"t":764,"s":"  \"username\": \"username\""}
+{"t":764,"s":"}"}
+{"t":764,"s":"```"}
+{"t":764,"s":"**Response**"}
+{"t":764,"s":"```json"}
+{"t":764,"s":"{"}
+{"t":764,"s":"  \"organization_id\": \"organization_id\","}
+{"t":764,"s":"  \"inbox_id\": \"inbox_id\","}
+{"t":764,"s":"  \"api_key\": \"api_key\""}
+{"t":764,"s":"}"}
+{"t":764,"s":"```"}
+{"t":764,"s":"**SDK Code**"}
+{"t":764,"s":"```python"}
+{"t":764,"s":"import requests"}
+{"t":764,"s":"url = \"https://api.agentmail.to/v0/agent/sign-up\""}
+{"t":764,"s":"payload = { \"username\": \"username\" }"}
+{"t":764,"s":"headers = {\"Content-Type\": \"application/json\"}"}
+{"t":764,"s":"response = requests.post(url, json=payload, headers=headers)"}
+{"t":764,"s":"print(response.json())"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```javascript"}
+{"t":764,"s":"const url = 'https://api.agentmail.to/v0/agent/sign-up';"}
+{"t":764,"s":"const options = {"}
+{"t":764,"s":"  method: 'POST',"}
+{"t":764,"s":"  headers: {'Content-Type': 'application/json'},"}
+{"t":764,"s":"  body: '{\"username\":\"username\"}'"}
+{"t":764,"s":"};"}
+{"t":764,"s":"try {"}
+{"t":764,"s":"  const response = await fetch(url, options);"}
+{"t":764,"s":"  const data = await response.json();"}
+{"t":764,"s":"  console.log(data);"}
+{"t":764,"s":"} catch (error) {"}
+{"t":764,"s":"  console.error(error);"}
+{"t":764,"s":"}"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```go"}
+{"t":764,"s":"package main"}
+{"t":764,"s":"import ("}
+{"t":764,"s":"\t\"fmt\""}
+{"t":764,"s":"\t\"strings\""}
+{"t":764,"s":"\t\"net/http\""}
+{"t":764,"s":"\t\"io\""}
+{"t":764,"s":")"}
+{"t":764,"s":"func main() {"}
+{"t":764,"s":"\turl := \"https://api.agentmail.to/v0/agent/sign-up\""}
+{"t":764,"s":"\tpayload := strings.NewReader(\"{\\n  \\\"username\\\": \\\"username\\\"\\n}\")"}
+{"t":764,"s":"\treq, _ := http.NewRequest(\"POST\", url, payload)"}
+{"t":764,"s":"\treq.Header.Add(\"Content-Type\", \"application/json\")"}
+{"t":764,"s":"\tres, _ := http.DefaultClient.Do(req)"}
+{"t":764,"s":"\tdefer res.Body.Close()"}
+{"t":764,"s":"\tbody, _ := io.ReadAll(res.Body)"}
+{"t":764,"s":"\tfmt.Println(res)"}
+{"t":764,"s":"\tfmt.Println(string(body))"}
+{"t":764,"s":"}"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```ruby"}
+{"t":764,"s":"require 'uri'"}
+{"t":764,"s":"require 'net/http'"}
+{"t":764,"s":"url = URI(\"https://api.agentmail.to/v0/agent/sign-up\")"}
+{"t":764,"s":"http = Net::HTTP.new(url.host, url.port)"}
+{"t":764,"s":"http.use_ssl = true"}
+{"t":764,"s":"request = Net::HTTP::Post.new(url)"}
+{"t":764,"s":"request[\"Content-Type\"] = 'application/json'"}
+{"t":764,"s":"request.body = \"{\\n  \\\"username\\\": \\\"username\\\"\\n}\""}
+{"t":764,"s":"response = http.request(request)"}
+{"t":764,"s":"puts response.read_body"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```java"}
+{"t":764,"s":"import com.mashape.unirest.http.HttpResponse;"}
+{"t":764,"s":"import com.mashape.unirest.http.Unirest;"}
+{"t":764,"s":"HttpResponse<String> response = Unirest.post(\"https://api.agentmail.to/v0/agent/sign-up\")"}
+{"t":764,"s":"  .header(\"Content-Type\", \"application/json\")"}
+{"t":764,"s":"  .body(\"{\\n  \\\"username\\\": \\\"username\\\"\\n}\")"}
+{"t":764,"s":"  .asString();"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```php"}
+{"t":764,"s":"<?php"}
+{"t":764,"s":"require_once('vendor/autoload.php');"}
+{"t":764,"s":"$client = new \\GuzzleHttp\\Client();"}
+{"t":764,"s":"$response = $client->request('POST', 'https://api.agentmail.to/v0/agent/sign-up', ["}
+{"t":764,"s":"  'body' => '{"}
+{"t":764,"s":"  \"username\": \"username\""}
+{"t":764,"s":"}',"}
+{"t":764,"s":"  'headers' => ["}
+{"t":764,"s":"    'Content-Type' => 'application/json',"}
+{"t":764,"s":"  ],"}
+{"t":764,"s":"]);"}
+{"t":764,"s":"echo $response->getBody();"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```csharp"}
+{"t":764,"s":"using RestSharp;"}
+{"t":764,"s":"var client = new RestClient(\"https://api.agentmail.to/v0/agent/sign-up\");"}
+{"t":764,"s":"var request = new RestRequest(Method.POST);"}
+{"t":764,"s":"request.AddHeader(\"Content-Type\", \"application/json\");"}
+{"t":764,"s":"request.AddParameter(\"application/json\", \"{\\n  \\\"username\\\": \\\"username\\\"\\n}\", ParameterType.RequestBody);"}
+{"t":764,"s":"IRestResponse response = client.Execute(request);"}
+{"t":764,"s":"```"}
+{"t":764,"s":"```swift"}
+{"t":764,"s":"import Foundation"}
+{"t":764,"s":"let headers = [\"Content-Type\": \"application/json\"]"}
+{"t":764,"s":"let parameters = [\"username\": \"username\"] as [String : Any]"}
+{"t":764,"s":"let postData = JSONSerialization.data(withJSONObject: parameters, options: [])"}
+{"t":764,"s":"let request = NSMutableURLRequest(url: NSURL(string: \"https://api.agentmail.to/v0/agent/sign-up\")! as URL,"}
+{"t":764,"s":"                                        cachePolicy: .useProtocolCachePolicy,"}
+{"t":764,"s":"                                    timeoutInterval: 10.0)"}
+{"t":764,"s":"request.httpMethod = \"POST\""}
+{"t":764,"s":"request.allHTTPHeaderFields = headers"}
+{"t":764,"s":"request.httpBody = postData as Data"}
+{"t":764,"s":"let session = URLSession.shared"}
+{"t":764,"s":"let dataTask = session.dataTask(with: request as URLRequest, completionHandler: { (data, response, error) -> Void in"}
+{"t":764,"s":"  if (error != nil) {"}
+{"t":764,"s":"    print(error as Any)"}
+{"t":764,"s":"  } else {"}
+{"t":764,"s":"    let httpResponse = response as? HTTPURLResponse"}
+{"t":764,"s":"    print(httpResponse)"}
+{"t":764,"s":"  }"}
+{"t":764,"s":"})"}
+{"t":764,"s":"dataTask.resume()"}
+{"t":766,"s":"```"}

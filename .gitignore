@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.vercel/
+.env*
+# Raw, unredacted captures never leave the machine
+evidence/raw/

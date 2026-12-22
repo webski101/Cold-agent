@@ -1,0 +1,28 @@
+{"t":378,"s":"# auth.md"}
+{"t":378,"s":"You are an agent that wants to use AgentMail on a user's behalf. This file explains how to get credentials and use them safely."}
+{"t":378,"s":"Hosts:"}
+{"t":378,"s":"- API (resource server): https://api.agentmail.to (EU: https://api.agentmail.eu)"}
+{"t":378,"s":"- MCP server: https://mcp.agentmail.to/mcp (OAuth 2.1 with PKCE, discovery at https://mcp.agentmail.to/.well-known/oauth-protected-resource)"}
+{"t":378,"s":"- Console (where users manage keys): https://console.agentmail.to/?utm_source=llms_txt&utm_medium=agent_doc"}
+{"t":378,"s":"- Docs: https://docs.agentmail.to (index: https://docs.agentmail.to/llms.txt)"}
+{"t":378,"s":"## Use existing tooling first"}
+{"t":378,"s":"1. MCP: if you are an MCP client, connect to https://mcp.agentmail.to/mcp. In clients that support MCP OAuth, it signs the user in with OAuth, so you never handle a key."}
+{"t":378,"s":"2. CLI: if you run shell commands, use the `agentmail` CLI. See https://docs.agentmail.to/integrations/cli"}
+{"t":378,"s":"3. SDKs: Python (`pip install agentmail`) and TypeScript (`npm install agentmail`) both read AGENTMAIL_API_KEY from the environment."}
+{"t":378,"s":"## API key"}
+{"t":378,"s":"The API takes a bearer key: `Authorization: Bearer [REDACTED:token] Keys start with `am_`."}
+{"t":378,"s":"Look for it in this order: CLI flag, AGENTMAIL_API_KEY env var, a .env file the user pointed you to, the MCP server's environment."}
+{"t":378,"s":"If none is set, do not ask the user to paste it into chat. Ask them to create a key at https://console.agentmail.to/?utm_source=llms_txt&utm_medium=agent_doc with the narrowest permissions that fit (see https://docs.agentmail.to/permissions), put it in AGENTMAIL_API_KEY, and resume."}
+{"t":378,"s":"A 401 on a key that used to work means it was revoked. Drop it and ask the user to refresh it."}
+{"t":378,"s":"## Agent sign-up (no human needed to start)"}
+{"t":378,"s":"An agent can create its own account and get an API key in one call:"}
+{"t":378,"s":"POST https://api.agentmail.to/v0/agent/sign-up"}
+{"t":378,"s":"{\"username\": \"my-agent\", \"human_email\": \"owner@example.com\", \"referrer\": \"auth_md\"}"}
+{"t":378,"s":"The response returns the API key once. Store it right away."}
+{"t":378,"s":"Until the owner verifies, the agent can send only to its owner's email address (10 sends a day). The owner gets a 6 digit code. Submit it with POST /v0/agent/verify {\"otp_code\": \"123456\"} to lift the limit and send to anyone."}
+{"t":378,"s":"Leaving out human_email gives a receive-only inbox. Add the owner later with POST /v0/agent/human."}
+{"t":378,"s":"Details: https://www.agentmail.to/docs/api-reference/agent/sign-up and https://www.agentmail.to/docs/knowledge-base/agent-sign-up-limits"}
+{"t":378,"s":"## Testing"}
+{"t":378,"s":"No sandbox address needed. An agent that signs up with its owner's email can email that owner right away, so you test against a real inbox you control, with real delivery, from the first minute. Once the owner verifies, you can email other recipients too; new accounts ramp up how many distinct recipients they can reach."}
+{"t":378,"s":"## Full guide"}
+{"t":378,"s":"https://www.agentmail.to/docs/agent-onboarding"}

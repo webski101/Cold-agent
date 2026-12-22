@@ -1,0 +1,11 @@
+{"t":231,"s":"<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />"}
+{"t":270,"s":"▲ vercel signup [options]"}
+{"t":270,"s":"Create a Vercel account and sign in."}
+{"t":270,"s":"Options:"}
+{"t":270,"s":"  --email <EMAIL>  Email address to use when creating the account"}
+{"t":270,"s":"Global Options: See `vercel --help` (except --token)"}
+{"t":270,"s":"Examples:"}
+{"t":270,"s":"  Create a Vercel account with an email address."}
+{"t":270,"s":"    vercel signup --email user@example.com"}
+{"t":270,"s":"  Create a Vercel account and enter your email when prompted."}
+{"t":270,"s":"    vercel signup"}

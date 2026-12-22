@@ -1,0 +1,24 @@
+{"t":1595,"s":"CLI output after 1502 ms:"}
+{"t":1595,"s":"<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />"}
+{"t":1595,"s":"> "}
+{"t":1595,"s":"  Visit https://vercel.com/signup?email=[REDACTED:secret]%40agentmail.to&autoSubmit=1&next=%2Foauth%2Fdevice%3Fuser_code%3D[REDACTED:user-code] to create your account with [REDACTED:secret] (device code [REDACTED:user-code])."}
+{"t":1595,"s":"sign-up page: https://vercel.com/signup; query keys: email, autoSubmit, next"}
+{"t":1596,"s":"autoSubmit removed: true"}
+{"t":5558,"s":"HTTP 200; landed on https://vercel.com/signup; title=\"Sign Up – Vercel\""}
+{"t":5574,"s":"visible text:"}
+{"t":5574,"s":"Skip to content"}
+{"t":5574,"s":"Log In"}
+{"t":5574,"s":"Your first deploy"}
+{"t":5574,"s":"is just a sign-up away."}
+{"t":5574,"s":"Continue with Email"}
+{"t":5574,"s":"← Other Sign Up options"}
+{"t":5574,"s":"By continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice."}
+{"t":5574,"s":"80% faster from design to live"}
+{"t":5574,"s":"~60 days to two patent-pending products"}
+{"t":5596,"s":"control: INPUT|email|email|Email Address||"}
+{"t":5602,"s":"control: BUTTON|submit|||Continue with Email|"}
+{"t":5602,"s":"frames: vercel.com"}
+{"t":5602,"s":"non-GET requests on load: POST vercel.com/api/stream/internal, POST vercel.com/api/jwt, POST o205439.ingest.sentry.io/api/1323670/envelope/"}
+{"t":5696,"s":"S032 shots/signup-unsubmitted-1440.png"}
+{"t":9335,"s":"S033 shots/signup-unsubmitted-390.png"}
+{"t":9383,"s":"sign-up POSTs blocked: 0"}

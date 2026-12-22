@@ -1,0 +1,53 @@
+{"t":399,"s":"---"}
+{"t":399,"s":"title: vercel signup"}
+{"t":399,"s":"description: Learn how to create a new Vercel account using the vercel signup CLI command."}
+{"t":399,"s":"url: \"https://vercel.com/docs/cli/signup\""}
+{"t":399,"s":"docs_index: /llms.txt"}
+{"t":399,"s":"lastUpdated: 2026-11-14"}
+{"t":399,"s":"navTitle: \"vercel signup\""}
+{"t":399,"s":"related:"}
+{"t":399,"s":"  - /docs/cli/deploy"}
+{"t":399,"s":"  - /docs/deployments/deploy-without-logging-in"}
+{"t":399,"s":"  - /docs/cli/login"}
+{"t":399,"s":"  - /docs/cli/whoami"}
+{"t":399,"s":"  - /docs/cli/global-options"}
+{"t":399,"s":"install_vercel_plugin: npx plugins add vercel/vercel-plugin"}
+{"t":399,"s":"search_with_vercel_cli: \"npx vercel@latest docs search \\\"<query>\\\"\""}
+{"t":399,"s":"search_kb_with_vercel_cli: \"npx vercel@latest kb search \\\"<query>\\\"\""}
+{"t":399,"s":"---"}
+{"t":399,"s":"> For an index of all documentation, see [/llms.txt](/llms.txt)."}
+{"t":399,"s":"The `vercel signup` command allows you to create a new Vercel account through Vercel CLI. Once sign-up is complete, you are signed in to Vercel CLI with the new account."}
+{"t":399,"s":"You don't need an account to deploy. Run [`vercel deploy --temporary`](/docs/cli/deploy#temporary) to get a live URL, then claim the project later. See [Deploying without logging in](/docs/deployments/deploy-without-logging-in)."}
+{"t":399,"s":"If you already have a Vercel account, use [`vercel login`](/docs/cli/login) instead."}
+{"t":399,"s":"## Usage"}
+{"t":399,"s":"```bash title=\"terminal\""}
+{"t":399,"s":"vercel signup"}
+{"t":399,"s":"```"}
+{"t":399,"s":"Using the `vercel signup` command to create a new Vercel account."}
+{"t":399,"s":"The command asks for your email address, then opens the sign-up page in your browser, where you create the account with that email address."}
+{"t":399,"s":"Run [`vercel whoami`](/docs/cli/whoami) to confirm the account you are signed in as."}
+{"t":399,"s":"## Unique options"}
+{"t":399,"s":"These are options that only apply to the `vercel signup` command."}
+{"t":399,"s":"### Email"}
+{"t":399,"s":"The `--email` option sets the email address for the new account, so the command doesn't ask for it. It's required when Vercel CLI can't prompt you, for example when a coding agent runs the command:"}
+{"t":399,"s":"```bash title=\"terminal\""}
+{"t":399,"s":"vercel signup --email user@example.com"}
+{"t":399,"s":"```"}
+{"t":399,"s":"Using the `vercel signup` command with the `--email` option."}
+{"t":399,"s":"## Global Options"}
+{"t":399,"s":"The following [global options](/docs/cli/global-options) can be passed when using the `vercel signup` command:"}
+{"t":399,"s":"- [`--cwd`](/docs/cli/global-options#current-working-directory)"}
+{"t":399,"s":"- [`--debug`](/docs/cli/global-options#debug)"}
+{"t":399,"s":"- [`--global-config`](/docs/cli/global-options#global-config)"}
+{"t":399,"s":"- [`--help`](/docs/cli/global-options#help)"}
+{"t":399,"s":"- [`--local-config`](/docs/cli/global-options#local-config)"}
+{"t":399,"s":"- [`--no-color`](/docs/cli/global-options#no-color)"}
+{"t":399,"s":"- [`--no-retry`](/docs/cli/global-options#no-retry)"}
+{"t":399,"s":"- [`--non-interactive`](/docs/cli/global-options#non-interactive)"}
+{"t":399,"s":"- [`--scope`](/docs/cli/global-options#scope)"}
+{"t":399,"s":"- [`--version`](/docs/cli/global-options#version)"}
+{"t":399,"s":"For more information on global options and their usage, refer to the [options section](/docs/cli/global-options)."}
+{"t":399,"s":"---"}
+{"t":399,"s":"For a semantic overview of all documentation, see [/sitemap.md](/sitemap.md)"}
+{"t":399,"s":"For an index of all available documentation, see [/llms.txt](/llms.txt)"}
+{"t":401,"s":"For agent-facing discovery, including API and MCP surfaces, see [/agents.md](/agents.md)"}
