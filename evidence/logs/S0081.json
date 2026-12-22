@@ -1,0 +1,14 @@
+{
+ "id": "S0081",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\nError: No existing credentials found. Run `vercel deploy --temporary` to create a temporary deployment you can claim later, or `vercel login` to log in.\nLearn More: https://err.sh/vercel/no-credentials-found\n",
+ "timed": [
+  [
+   287,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   383,
+   "Error: No existing credentials found. Run `vercel deploy --temporary` to create a temporary deployment you can claim later, or `vercel login` to log in.\nLearn More: https://err.sh/vercel/no-credentials-found\n"
+  ]
+ ]
+}

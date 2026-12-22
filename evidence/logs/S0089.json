@@ -1,0 +1,14 @@
+{
+ "id": "S0089",
+ "output": "deploy exit 0 \"url\": \"https://quick-crystal-fuysi11.tmp.now\" \"readyState\": \"READY\"\nnew version (ending at S0088) served 0.3 s after READY, on request 1\n",
+ "timed": [
+  [
+   9542,
+   "deploy exit 0 \"url\": \"https://quick-crystal-fuysi11.tmp.now\" \"readyState\": \"READY\"\n"
+  ],
+  [
+   9821,
+   "new version (ending at S0088) served 0.3 s after READY, on request 1\n"
+  ]
+ ]
+}

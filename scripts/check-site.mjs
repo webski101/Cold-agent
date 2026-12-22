@@ -7,6 +7,8 @@ for (const w of [390, 1440]) {
   t(r.status() === 200, `${w}px: HTTP ${r.status()}`);
   const over = await p.evaluate(() => { const d = document.documentElement; return [d.scrollWidth - d.clientWidth, [...document.querySelectorAll('main *')].filter(e => e.getBoundingClientRect().right > d.clientWidth + 1 && !e.closest('.term')).slice(0, 4).map(e => e.className || e.tagName)]; });
   t(over[0] <= 0 && !over[1].length, `${w}px: no sideways scroll ${over[1].join(',')}`);
+  const og = await p.locator('meta[property="og:image"]').getAttribute('content'); t(!url.startsWith('https') || og === url + '/og.png', `${w}px: og:image is ${og}`);
+  t(await p.locator('a[href*="basescan.org/tx/0x"]').count() === 1, `${w}px: anchor transaction linked`);
   t(await p.locator('a[href="https://poidh.xyz/base/bounty/1626"]').count() > 0, `${w}px: bounty link present`);
   await p.locator('.tabs button', { hasText: 'Walls' }).click(); t(await p.locator('.steps li').count() >= 4, `${w}px: wall filter works`);
   await p.locator('#walls .ref', { hasText: 'S0024' }).click(); await p.waitForTimeout(700); t(await p.locator('#S0024 details').getAttribute('open') !== null, `${w}px: citation opens its step`);

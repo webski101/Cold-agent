@@ -1,0 +1,86 @@
+{
+ "id": "S0093",
+ "output": "ok   390px: HTTP 200\nok   390px: no sideways scroll \nok   390px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\nok   390px: anchor transaction linked\nok   390px: bounty link present\nok   390px: wall filter works\nok   390px: citation opens its step\nok   390px: replay runs in real time (2.6 s / 6.7 s)\nok   390px: no page errors \nok   1440px: HTTP 200\nok   1440px: no sideways scroll \nok   1440px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\nok   1440px: anchor transaction linked\nok   1440px: bounty link present\nok   1440px: wall filter works\nok   1440px: citation opens its step\nok   1440px: replay runs in real time (2.6 s / 6.7 s)\nok   1440px: no page errors \nog.png HTTP 200 image/png\nbounty link HTTP 200\nrepo HTTP 200\n",
+ "timed": [
+  [
+   1350,
+   "ok   390px: HTTP 200\n"
+  ],
+  [
+   1389,
+   "ok   390px: no sideways scroll \n"
+  ],
+  [
+   1414,
+   "ok   390px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\n"
+  ],
+  [
+   1417,
+   "ok   390px: anchor transaction linked\n"
+  ],
+  [
+   1419,
+   "ok   390px: bounty link present\n"
+  ],
+  [
+   1477,
+   "ok   390px: wall filter works\n"
+  ],
+  [
+   2228,
+   "ok   390px: citation opens its step\n"
+  ],
+  [
+   7338,
+   "ok   390px: replay runs in real time (2.6 s / 6.7 s)\n"
+  ],
+  [
+   7338,
+   "ok   390px: no page errors \n"
+  ],
+  [
+   9298,
+   "ok   1440px: HTTP 200\n"
+  ],
+  [
+   9324,
+   "ok   1440px: no sideways scroll \n"
+  ],
+  [
+   9350,
+   "ok   1440px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\n"
+  ],
+  [
+   9354,
+   "ok   1440px: anchor transaction linked\n"
+  ],
+  [
+   9362,
+   "ok   1440px: bounty link present\n"
+  ],
+  [
+   9416,
+   "ok   1440px: wall filter works\n"
+  ],
+  [
+   10163,
+   "ok   1440px: citation opens its step\n"
+  ],
+  [
+   14733,
+   "ok   1440px: replay runs in real time (2.6 s / 6.7 s)\nok   1440px: no page errors \n"
+  ],
+  [
+   16155,
+   "og.png HTTP 200 image/png\n"
+  ],
+  [
+   16678,
+   "bounty link HTTP 200\n"
+  ],
+  [
+   17205,
+   "repo HTTP 200\n"
+  ]
+ ]
+}

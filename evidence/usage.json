@@ -1,17 +1,17 @@
 {
- "measured_at": "2026-12-22T23:40:26.692Z",
- "requests": 29,
+ "measured_at": "2026-12-22T23:44:41.566Z",
+ "requests": 38,
  "models": {
-  "claude-opus-5-6": 29
+  "claude-opus-5-6": 38
  },
  "tokens": {
-  "input": 55,
-  "cache_write_1h": 185073,
+  "input": 71,
+  "cache_write_1h": 229192,
   "cache_write_5m": 0,
-  "cache_read": 4851862,
-  "output": 59499
+  "cache_read": 7250870,
+  "output": 75439
  },
- "total_tokens": 5096489,
+ "total_tokens": 7555572,
  "price_per_mtok_usd": {
   "input": 4,
   "cache_write_1h": 8,
@@ -20,5 +20,5 @@
   "output": 20
  },
  "price_source": "https://platform.claude.com/docs/en/about-claude/pricing",
- "estimated_usd": 3.64
+ "estimated_usd": 4.79
 }

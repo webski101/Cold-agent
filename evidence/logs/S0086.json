@@ -1,0 +1,10 @@
+{
+ "id": "S0086",
+ "output": "to self: true | value: 0x0 | input equals hash of S0084: true\n",
+ "timed": [
+  [
+   160,
+   "to self: true | value: 0x0 | input equals hash of S0084: true\n"
+  ]
+ ]
+}

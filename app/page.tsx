@@ -105,12 +105,12 @@ export default function Page() {
         <h2>Time, tokens and cost</h2>
         <dl className="cost">
           <div><dd>{secs(run)}</dd><dt>From opening vercel.com to the last onboarding step <R ids={['S0007', 'S0051']} /></dt></div>
-          <div><dd>{secs(step('S0017').duration_ms)}</dd><dt>Of that, to a live site <R ids={['S0017']} /></dt></div>
+          <div><dd>{secs(step('S0017').duration_ms)}</dd><dt>For the deploy command that put a site live <R ids={['S0017']} /></dt></div>
           <div><dd>{(tok / 1e6).toFixed(1)}M</dd><dt>Tokens in {usage.requests} model requests, {Math.round(usage.tokens.cache_read / tok * 100)}% of them cheap cache reads. Covers building this site too.</dt></div>
           <div><dd>${usage.estimated_usd.toFixed(2)}</dd><dt>Estimated model cost at list prices, not a bill <R ids={['S0079']} /></dt></div>
           <div><dd>$0</dd><dt>Paid to Vercel and AgentMail</dt></div>
         </dl>
-        <p className="sub">Tokens were counted at {usage.measured_at.slice(11, 16)} UTC, just before this build, so the final total is a little higher. The Base network fee for the anchor{anchor ? ` was ${anchor.fee_eth} ETH` : ' comes on top'}.</p>
+        <p className="sub">Tokens were counted at {usage.measured_at.slice(11, 16)} UTC, just before this build, so the final total is a little higher. The Base network fee for the anchor{anchor ? ` was ${Number(anchor.fee_eth).toFixed(8)} ETH` : ' comes on top'}.</p>
       </section>
 
       <section className="band" id="fixes">

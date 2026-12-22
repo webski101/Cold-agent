@@ -1,0 +1,18 @@
+{
+ "id": "S0094",
+ "output": "https://base.blockscout.com/api/v2/smart-contracts/0x5555Fa783936C260f77385b4E153B9725feF1719 SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON\nsourcify.dev HTTP 200 verified: exact_match name: PoidhV3\n   event ClaimCreated(uint256 id, address issuer, uint256 bountyId, address bountyIssuer, string title, string description, uint256 createdAt, string imageUri, uint256 round) \n   function bounties(uint256 ) view\n   function bountyCurrentVotingClaim(uint256 bountyId) view\n   function createClaim(uint256 bountyId, string name, string description, string uri) nonpayable\n",
+ "timed": [
+  [
+   192,
+   "https://base.blockscout.com/api/v2/smart-contracts/0x5555Fa783936C260f77385b4E153B9725feF1719 SyntaxError: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON\n"
+  ],
+  [
+   354,
+   "sourcify.dev HTTP 200 verified: exact_match name: PoidhV3\n   event ClaimCreated(uint256 id, address issuer, uint256 bountyId, address bountyIssuer, string title, string description, uint256 createdAt, string imageUri, uint256 round) \n   function bounties(uint256 ) view\n   function bountyCurrentVotingClaim(uint256 bountyId) view\n"
+  ],
+  [
+   355,
+   "   function createClaim(uint256 bountyId, string name, string description, string uri) nonpayable\n"
+  ]
+ ]
+}

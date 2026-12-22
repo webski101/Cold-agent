@@ -1,0 +1,74 @@
+{
+ "id": "S0088",
+ "output": "ok   390px: HTTP 200\nok   390px: no sideways scroll \nok   390px: bounty link present\nok   390px: wall filter works\nok   390px: citation opens its step\nok   390px: replay runs in real time (2.6 s / 6.7 s)\nok   390px: no page errors \nok   1440px: HTTP 200\nok   1440px: no sideways scroll \nok   1440px: bounty link present\nok   1440px: wall filter works\nok   1440px: citation opens its step\nok   1440px: replay runs in real time (2.6 s / 6.7 s)\nok   1440px: no page errors \nog.png HTTP 200 image/png 97317 bytes\n/tmp/og: PNG image data, 1200 x 630\nbounty link HTTP 200\nchain file HTTP 200\n",
+ "timed": [
+  [
+   1329,
+   "ok   390px: HTTP 200\n"
+  ],
+  [
+   1362,
+   "ok   390px: no sideways scroll \n"
+  ],
+  [
+   1386,
+   "ok   390px: bounty link present\n"
+  ],
+  [
+   1453,
+   "ok   390px: wall filter works\n"
+  ],
+  [
+   2205,
+   "ok   390px: citation opens its step\n"
+  ],
+  [
+   6794,
+   "ok   390px: replay runs in real time (2.6 s / 6.7 s)\n"
+  ],
+  [
+   6794,
+   "ok   390px: no page errors \n"
+  ],
+  [
+   8800,
+   "ok   1440px: HTTP 200\n"
+  ],
+  [
+   8836,
+   "ok   1440px: no sideways scroll \n"
+  ],
+  [
+   8859,
+   "ok   1440px: bounty link present\n"
+  ],
+  [
+   8901,
+   "ok   1440px: wall filter works\n"
+  ],
+  [
+   9660,
+   "ok   1440px: citation opens its step\n"
+  ],
+  [
+   12662,
+   "ok   1440px: replay runs in real time (2.6 s / 6.7 s)\nok   1440px: no page errors \n"
+  ],
+  [
+   14123,
+   "og.png HTTP 200 image/png 97317 bytes\n"
+  ],
+  [
+   14129,
+   "/tmp/og: PNG image data, 1200 x 630\n"
+  ],
+  [
+   14552,
+   "bounty link HTTP 200\n"
+  ],
+  [
+   14689,
+   "chain file HTTP 200\n"
+  ]
+ ]
+}

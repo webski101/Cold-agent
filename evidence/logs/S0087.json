@@ -1,0 +1,134 @@
+{
+ "id": "S0087",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n> Building your project locally…\nWARNING: You should not upload the `.next` directory.\nInstalling dependencies...\n\nup to date in 241ms\n\n28 packages are looking for funding\n  run `npm fund` for details\nDetected Next.js version: 16.5.3\nRunning \"npm run build\"\n\n> cold-agent@1.0.0 build\n> npm run prepare-evidence && next build\n\n\n> cold-agent@1.0.0 prepare-evidence\n> node scripts/publish-evidence.mjs\n\n▲ Next.js 16.5.3 (Turbopack)\n✓ Running next.config.mjs took 15ms\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 245ms\n  Running TypeScript ...\n  Finished TypeScript in 251ms ...\n  Collecting page data using 3 workers ...\n  Generating static pages using 3 workers (0/3) ...\n✓ Generating static pages using 3 workers (3/3) in 171ms\n  Finalizing page optimization ...\n\nRoute (app)\n┌ ○ /\n└ ○ /_not-found\n\n\n○  (Static)  prerendered as static content\n\nNotice: detected `next export`, this de-opts some Next.js features\nSee more info: https://nextjs.org/docs/advanced-features/static-html-export\nUploading…\nQueued… (uploading 2.6s)\nBuilding… (queued 1.4s)\nAliasing… (building 2.3s)\n\n▲ Temporary       https://quick-crystal-fuysi11.tmp.now\n{\n  \"status\": \"ok\",\n  \"deployment\": {\n    \"id\": \"dpl_2CvwK2Cz6RrQkfruzbBVKCcPgCDj\",\n    \"url\": \"https://quick-crystal-fuysi11.tmp.now\",\n    \"productionUrl\": null,\n    \"inspectorUrl\": null,\n    \"readyState\": \"READY\",\n    \"target\": \"production\",\n    \"environment\": \"production\",\n    \"deploymentApiUrl\": \"https://api.vercel.com/v13/deployments/dpl_2CvwK2Cz6RrQkfruzbBVKCcPgCDj\",\n    \"expiresAt\": 1797986550574,\n    \"claimUrl\": \"[REDACTED:field]\"\n  },\n  \"stages\": [\n    {\n      \"name\": \"uploading\",\n      \"durationMs\": 2598\n    },\n    {\n      \"name\": \"queued\",\n      \"durationMs\": 1363\n    },\n    {\n      \"name\": \"building\",\n      \"durationMs\": 2319\n    },\n    {\n      \"name\": \"aliasing\",\n      \"durationMs\": 0\n    }\n  ],\n  \"message\": \"Anonymous deployment quick-crystal-fuysi11.tmp.now ready. It expires in 59 minutes. Claim it at https://vercel.com/[REDACTED:claim-or-token-url] to keep it.\",\n  \"next\": [\n    {\n      \"command\": \"vercel deploy --temporary\",\n      \"when\": \"Redeploy changes to the same anonymous deployment\"\n    },\n    {\n      \"command\": \"vercel login\",\n      \"when\": \"Create an account to keep deploying\"\n    }\n  ]\n}\n",
+ "timed": [
+  [
+   225,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   322,
+   "> Building your project locally…\n"
+  ],
+  [
+   706,
+   "WARNING: You should not upload the `.next` directory.\n"
+  ],
+  [
+   712,
+   "Installing dependencies...\n"
+  ],
+  [
+   1001,
+   "\nup to date in 241ms\n"
+  ],
+  [
+   1001,
+   "\n28 packages are looking for funding\n  run `npm fund` for details\n"
+  ],
+  [
+   1009,
+   "Detected Next.js version: 16.5.3\n"
+  ],
+  [
+   1013,
+   "Running \"npm run build\"\n"
+  ],
+  [
+   1104,
+   "\n> cold-agent@1.0.0 build\n> npm run prepare-evidence && next build\n\n"
+  ],
+  [
+   1172,
+   "\n> cold-agent@1.0.0 prepare-evidence\n> node scripts/publish-evidence.mjs\n\n"
+  ],
+  [
+   1488,
+   "▲ Next.js 16.5.3 (Turbopack)\n"
+  ],
+  [
+   1504,
+   "✓ Running next.config.mjs took 15ms\n"
+  ],
+  [
+   1577,
+   "\n"
+  ],
+  [
+   1606,
+   "  Creating an optimized production build ...\n"
+  ],
+  [
+   1856,
+   "✓ Compiled successfully in 245ms\n"
+  ],
+  [
+   1862,
+   "  Running TypeScript ...\n"
+  ],
+  [
+   2112,
+   "  Finished TypeScript in 251ms ...\n"
+  ],
+  [
+   2115,
+   "  Collecting page data using 3 workers ...\n"
+  ],
+  [
+   2424,
+   "  Generating static pages using 3 workers (0/3) ...\n"
+  ],
+  [
+   2596,
+   "✓ Generating static pages using 3 workers (3/3) in 171ms\n"
+  ],
+  [
+   2599,
+   "  Finalizing page optimization ...\n"
+  ],
+  [
+   2776,
+   "\n"
+  ],
+  [
+   2778,
+   "Route (app)\n┌ ○ /\n└ ○ /_not-found\n\n"
+  ],
+  [
+   2778,
+   "\n"
+  ],
+  [
+   2778,
+   "○  (Static)  prerendered as static content\n\n"
+  ],
+  [
+   2820,
+   "Notice: detected `next export`, this de-opts some Next.js features\nSee more info: https://nextjs.org/docs/advanced-features/static-html-export\n"
+  ],
+  [
+   2900,
+   "Uploading…\n"
+  ],
+  [
+   5498,
+   "Queued… (uploading 2.6s)\n"
+  ],
+  [
+   6862,
+   "Building… (queued 1.4s)\n"
+  ],
+  [
+   9180,
+   "Aliasing… (building 2.3s)\n\n"
+  ],
+  [
+   9180,
+   "▲ Temporary       https://quick-crystal-fuysi11.tmp.now\n"
+  ],
+  [
+   9180,
+   "{\n  \"status\": \"ok\",\n  \"deployment\": {\n    \"id\": \"dpl_2CvwK2Cz6RrQkfruzbBVKCcPgCDj\",\n    \"url\": \"https://quick-crystal-fuysi11.tmp.now\",\n    \"productionUrl\": null,\n    \"inspectorUrl\": null,\n    \"readyState\": \"READY\",\n    \"target\": \"production\",\n    \"environment\": \"production\",\n    \"deploymentApiUrl\": \"https://api.vercel.com/v13/deployments/dpl_2CvwK2Cz6RrQkfruzbBVKCcPgCDj\",\n    \"expiresAt\": 1797986550574,\n    \"claimUrl\": \"[REDACTED:field]\"\n  },\n  \"stages\": [\n    {\n      \"name\": \"uploading\",\n      \"durationMs\": 2598\n    },\n    {\n      \"name\": \"queued\",\n      \"durationMs\": 1363\n    },\n    {\n      \"name\": \"building\",\n      \"durationMs\": 2319\n    },\n    {\n      \"name\": \"aliasing\",\n      \"durationMs\": 0\n    }\n  ],\n  \"message\": \"Anonymous deployment quick-crystal-fuysi11.tmp.now ready. It expires in 59 minutes. Claim it at https://vercel.com/[REDACTED:claim-or-token-url] to keep it.\",\n  \"next\": [\n    {\n      \"command\": \"vercel deploy --temporary\",\n      \"when\": \"Redeploy changes to the same anonymous deployment\"\n    },\n    {\n      \"command\": \"vercel login\",\n      \"when\": \"Create an account to keep deploying\"\n    }\n  ]\n}\n"
+  ]
+ ]
+}
