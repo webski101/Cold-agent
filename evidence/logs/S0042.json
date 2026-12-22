@@ -1,0 +1,22 @@
+{
+ "id": "S0042",
+ "output": "Installed plugins:\n\n  > vercel@claude-plugins-official\n    Version: 0.56.0\n    Scope: user\n    Status: √ enabled\n\nBuilt-in plugins:\n\n  > cc-plugin-agents-md@builtin\n    Status: √ enabled\n\n  > cc-plugin-flag-gate@builtin\n    Status: √ enabled\n\n  > cc-plugin-flag@builtin\n    Status: √ enabled\n\n  > cc-plugin-plugin-authoring@builtin\n    Status: √ enabled\n---\nChecking MCP server health…\n\nplugin:vercel:vercel: https://mcp.vercel.com (HTTP) - ! Needs authentication\ncache\ninstalled_plugins.json\nknown_marketplaces.json\nmarketplaces\nstore\nsynced\n",
+ "timed": [
+  [
+   224,
+   "Installed plugins:\n\n  > vercel@claude-plugins-official\n    Version: 0.56.0\n    Scope: user\n    Status: √ enabled\n\nBuilt-in plugins:\n\n  > cc-plugin-agents-md@builtin\n    Status: √ enabled\n\n  > cc-plugin-flag-gate@builtin\n    Status: √ enabled\n\n  > cc-plugin-flag@builtin\n    Status: √ enabled\n\n  > cc-plugin-plugin-authoring@builtin\n    Status: √ enabled\n"
+  ],
+  [
+   437,
+   "---\n"
+  ],
+  [
+   1251,
+   "Checking MCP server health…\n\nplugin:vercel:vercel: https://mcp.vercel.com (HTTP) - ! Needs authentication\n"
+  ],
+  [
+   1253,
+   "cache\ninstalled_plugins.json\nknown_marketplaces.json\nmarketplaces\nstore\nsynced\n"
+  ]
+ ]
+}

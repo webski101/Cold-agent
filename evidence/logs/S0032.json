@@ -1,0 +1,18 @@
+{
+ "id": "S0032",
+ "output": "[\"Continue with Google\",\"Continue with GitHub\",\"Continue with ChatGPT\",\"Continue with Claude\",\"Show other options\"]\nurl https://vercel.com/signup | title Sign Up – Vercel\ntext: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nContinue with Google\nContinue with GitHub\nContinue with ChatGPT\nContinue with Claude\nShow other options\nContinue with Email →\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\n80% faster from design to live\n~60 days to two patent-pending products\n",
+ "timed": [
+  [
+   6781,
+   "[\"Continue with Google\",\"Continue with GitHub\",\"Continue with ChatGPT\",\"Continue with Claude\",\"Show other options\"]\n"
+  ],
+  [
+   7588,
+   "url https://vercel.com/signup | title Sign Up – Vercel\n"
+  ],
+  [
+   7589,
+   "text: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nContinue with Google\nContinue with GitHub\nContinue with ChatGPT\nContinue with Claude\nShow other options\nContinue with Email →\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\n80% faster from design to live\n~60 days to two patent-pending products\n"
+  ]
+ ]
+}

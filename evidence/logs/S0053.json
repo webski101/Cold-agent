@@ -1,0 +1,26 @@
+{
+ "id": "S0053",
+ "output": "get-started.md: unknown_error 0, 60 minutes 0, does-not-extend 1\ndocs/cli/signup.md: unknown_error 0, 60 minutes 0, does-not-extend 0\ndocs/deployments/deploy-without-logging-in.md: unknown_error 0, 60 minutes 0, does-not-extend 0\ndocs/deployments/claim-deployments.md: unknown_error 0, 60 minutes 0, does-not-extend 0\nThe Claim Deployments feature enables users to take control of deployments by transferring them to their Vercel accounts. Users can generate and share a claim URL, which allows others to assume ownership of these deployments. This feature is particularly helpful for AI-generated deployments and facilitates the transfer of projects between different accounts with different owners.\nWhen you deploy without an account, with [Vercel Drop](/docs/drop) or [`vercel deploy --temporary`](/docs/cli/deploy#temporary), you get a claim URL. Claiming moves the project to one of your teams, so it stops expiring and stays live.\n2. Log in, or create a free account.\nClaim the deployment before it expires. After it expires, you can't claim it, and you need an account to deploy it again. Don't share the claim URL, because anyone with it can claim the project.\nWhen a user claims a deployment, Vercel also transfers any associated resources (limited to specific providers) to the new owner's account. These resources maintain their connections to the project, ensuring a seamless transition of both the deployment and its dependencies.\n   - The user accesses the claim page using the URL and selects a team within their Vercel account to transfer the deployment.\n## Migrating personal projects to a company account\nFreelancers or employees can move deployments from their personal accounts to a company’s Vercel account by generating and sharing a claim URL.\n",
+ "timed": [
+  [
+   99,
+   "get-started.md: unknown_error 0, 60 minutes 0, does-not-extend 1\n"
+  ],
+  [
+   219,
+   "docs/cli/signup.md: unknown_error 0, 60 minutes 0, does-not-extend 0\n"
+  ],
+  [
+   319,
+   "docs/deployments/deploy-without-logging-in.md: unknown_error 0, 60 minutes 0, does-not-extend 0\n"
+  ],
+  [
+   436,
+   "docs/deployments/claim-deployments.md: unknown_error 0, 60 minutes 0, does-not-extend 0\n"
+  ],
+  [
+   546,
+   "The Claim Deployments feature enables users to take control of deployments by transferring them to their Vercel accounts. Users can generate and share a claim URL, which allows others to assume ownership of these deployments. This feature is particularly helpful for AI-generated deployments and facilitates the transfer of projects between different accounts with different owners.\nWhen you deploy without an account, with [Vercel Drop](/docs/drop) or [`vercel deploy --temporary`](/docs/cli/deploy#temporary), you get a claim URL. Claiming moves the project to one of your teams, so it stops expiring and stays live.\n2. Log in, or create a free account.\nClaim the deployment before it expires. After it expires, you can't claim it, and you need an account to deploy it again. Don't share the claim URL, because anyone with it can claim the project.\nWhen a user claims a deployment, Vercel also transfers any associated resources (limited to specific providers) to the new owner's account. These resources maintain their connections to the project, ensuring a seamless transition of both the deployment and its dependencies.\n   - The user accesses the claim page using the URL and selects a team within their Vercel account to transfer the deployment.\n## Migrating personal projects to a company account\nFreelancers or employees can move deployments from their personal accounts to a company’s Vercel account by generating and sharing a claim URL.\n"
+  ]
+ ]
+}

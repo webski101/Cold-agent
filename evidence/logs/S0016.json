@@ -1,0 +1,22 @@
+{
+ "id": "S0016",
+ "output": "AI_AGENT=claude-code_2-1-356_agent\nCLAUDECODE=1\nCLAUDE_CODE_REMOTE=true\n<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n> Logged out.\n> Run `vercel deploy --temporary` to create a temporary deployment you can claim later, or `vercel login` to log in.\n",
+ "timed": [
+  [
+   7,
+   "AI_AGENT=claude-code_2-1-356_agent\nCLAUDECODE=1\nCLAUDE_CODE_REMOTE=true\n"
+  ],
+  [
+   282,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   439,
+   "> Logged out.\n"
+  ],
+  [
+   439,
+   "> Run `vercel deploy --temporary` to create a temporary deployment you can claim later, or `vercel login` to log in.\n"
+  ]
+ ]
+}

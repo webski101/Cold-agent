@@ -1,0 +1,34 @@
+{
+ "id": "S0051",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\nUploading…\nQueued… (uploading 0.8s)\nBuilding… (queued 1.4s)\nAliasing… (building 2.3s)\n\n▲ Temporary       https://swift-apogee-ogdoln6.tmp.now\n{\n  \"status\": \"ok\",\n  \"deployment\": {\n    \"id\": \"dpl_FhCJXASvLZ8RjYYf2rxfsBwGYGqV\",\n    \"url\": \"https://swift-apogee-ogdoln6.tmp.now\",\n    \"productionUrl\": null,\n    \"inspectorUrl\": null,\n    \"readyState\": \"READY\",\n    \"target\": \"production\",\n    \"environment\": \"production\",\n    \"deploymentApiUrl\": \"https://api.vercel.com/v13/deployments/dpl_FhCJXASvLZ8RjYYf2rxfsBwGYGqV\",\n    \"expiresAt\": 1797985881401,\n    \"claimUrl\": \"[REDACTED:claim_url]\"\n  },\n  \"stages\": [\n    {\n      \"name\": \"uploading\",\n      \"durationMs\": 797\n    },\n    {\n      \"name\": \"queued\",\n      \"durationMs\": 1424\n    },\n    {\n      \"name\": \"building\",\n      \"durationMs\": 2334\n    },\n    {\n      \"name\": \"aliasing\",\n      \"durationMs\": 1\n    }\n  ],\n  \"message\": \"Anonymous deployment swift-apogee-ogdoln6.tmp.now ready. It expires in 55 minutes. Claim it at [REDACTED:claim_url] to keep it.\",\n  \"next\": [\n    {\n      \"command\": \"vercel deploy --temporary\",\n      \"when\": \"Redeploy changes to the same anonymous deployment\"\n    },\n    {\n      \"command\": \"vercel login\",\n      \"when\": \"Create an account to keep deploying\"\n    }\n  ]\n}\n",
+ "timed": [
+  [
+   220,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   525,
+   "Uploading…\n"
+  ],
+  [
+   1322,
+   "Queued… (uploading 0.8s)\n"
+  ],
+  [
+   2746,
+   "Building… (queued 1.4s)\n"
+  ],
+  [
+   5081,
+   "Aliasing… (building 2.3s)\n"
+  ],
+  [
+   5081,
+   "\n▲ Temporary       https://swift-apogee-ogdoln6.tmp.now\n"
+  ],
+  [
+   5082,
+   "{\n  \"status\": \"ok\",\n  \"deployment\": {\n    \"id\": \"dpl_FhCJXASvLZ8RjYYf2rxfsBwGYGqV\",\n    \"url\": \"https://swift-apogee-ogdoln6.tmp.now\",\n    \"productionUrl\": null,\n    \"inspectorUrl\": null,\n    \"readyState\": \"READY\",\n    \"target\": \"production\",\n    \"environment\": \"production\",\n    \"deploymentApiUrl\": \"https://api.vercel.com/v13/deployments/dpl_FhCJXASvLZ8RjYYf2rxfsBwGYGqV\",\n    \"expiresAt\": 1797985881401,\n    \"claimUrl\": \"[REDACTED:claim_url]\"\n  },\n  \"stages\": [\n    {\n      \"name\": \"uploading\",\n      \"durationMs\": 797\n    },\n    {\n      \"name\": \"queued\",\n      \"durationMs\": 1424\n    },\n    {\n      \"name\": \"building\",\n      \"durationMs\": 2334\n    },\n    {\n      \"name\": \"aliasing\",\n      \"durationMs\": 1\n    }\n  ],\n  \"message\": \"Anonymous deployment swift-apogee-ogdoln6.tmp.now ready. It expires in 55 minutes. Claim it at [REDACTED:claim_url] to keep it.\",\n  \"next\": [\n    {\n      \"command\": \"vercel deploy --temporary\",\n      \"when\": \"Redeploy changes to the same anonymous deployment\"\n    },\n    {\n      \"command\": \"vercel login\",\n      \"when\": \"Create an account to keep deploying\"\n    }\n  ]\n}\n"
+  ]
+ ]
+}

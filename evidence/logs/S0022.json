@@ -1,0 +1,14 @@
+{
+ "id": "S0022",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n▲ vercel signup [options]\nCreate a Vercel account and sign in.\n\nOptions:\n  --email <EMAIL>  Email address to use when creating the account\n\nGlobal Options: See `vercel --help` (except --token)\n\nExamples:\n  Create a Vercel account with an email address.\n    vercel signup --email user@example.com\n\n  Create a Vercel account and enter your email when prompted.\n    vercel signup\n",
+ "timed": [
+  [
+   189,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   227,
+   "▲ vercel signup [options]\nCreate a Vercel account and sign in.\n\nOptions:\n  --email <EMAIL>  Email address to use when creating the account\n\nGlobal Options: See `vercel --help` (except --token)\n\nExamples:\n  Create a Vercel account with an email address.\n    vercel signup --email user@example.com\n\n  Create a Vercel account and enter your email when prompted.\n    vercel signup\n"
+  ]
+ ]
+}

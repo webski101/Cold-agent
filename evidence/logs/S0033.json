@@ -1,0 +1,18 @@
+{
+ "id": "S0033",
+ "output": "POST https://vercel.com/signup 200 0:{\"a\":\"$@1\",\"q\":\"?next=%2Fclaim-deployment%3Fcode%3D[REDACTED:claim_code]\",\"i\":false}\n1:{\"code\":\"unknown_error\",\"message\":\"Please try again later or use a different signup method.\"}\n\nurl https://vercel.com/signup | title Sign Up – Vercel\ntext: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nPlease try again or try a different sign up method. If you continue to have issues, please complete the account recovery form for further assistance.\nContinue with Email\n← Other Sign Up options\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\n20× lower retry rate for AI requests\n80% YoY growth on Black Friday with zero downtime\n",
+ "timed": [
+  [
+   2908,
+   "POST https://vercel.com/signup 200 0:{\"a\":\"$@1\",\"q\":\"?next=%2Fclaim-deployment%3Fcode%3D[REDACTED:claim_code]\",\"i\":false}\n1:{\"code\":\"unknown_error\",\"message\":\"Please try again later or use a different signup method.\"}\n\n"
+  ],
+  [
+   10822,
+   "url https://vercel.com/signup | title Sign Up – Vercel\n"
+  ],
+  [
+   10827,
+   "text: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nPlease try again or try a different sign up method. If you continue to have issues, please complete the account recovery form for further assistance.\nContinue with Email\n← Other Sign Up options\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\n20× lower retry rate for AI requests\n80% YoY growth on Black Friday with zero downtime\n"
+  ]
+ ]
+}

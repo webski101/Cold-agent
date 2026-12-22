@@ -1,0 +1,30 @@
+{
+ "id": "S0007",
+ "output": "HTTP 200, 617792 bytes, 0.131996s\n-- response headers that help agents\ncontent-type: text/html; charset=utf-8\r\nlink: </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\"\r\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\r\n-- links or text naming agents\n      3 href=\"/signup\"\n      3 href=\"/agent\"\n      1 href=\"https://is-agentic.com\"\n      1 href=\"/agents\"\n-- copyable prompts\n",
+ "timed": [
+  [
+   145,
+   "HTTP 200, 617792 bytes, 0.131996s\n"
+  ],
+  [
+   145,
+   "-- response headers that help agents\n"
+  ],
+  [
+   146,
+   "content-type: text/html; charset=utf-8\r\nlink: </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/ai-catalog.json>; rel=\"ai-catalog\"; type=\"application/ai-catalog+json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\"\r\nvary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch\r\n"
+  ],
+  [
+   147,
+   "-- links or text naming agents\n"
+  ],
+  [
+   153,
+   "      3 href=\"/signup\"\n      3 href=\"/agent\"\n      1 href=\"https://is-agentic.com\"\n      1 href=\"/agents\"\n"
+  ],
+  [
+   153,
+   "-- copyable prompts\n"
+  ]
+ ]
+}

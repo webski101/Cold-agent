@@ -1,0 +1,10 @@
+{
+ "id": "S0020",
+ "output": "HTTP 200 | fields returned: organization_id, inbox_id, email, api_key, instructions | inbox created (address withheld)\n",
+ "timed": [
+  [
+   502,
+   "HTTP 200 | fields returned: organization_id, inbox_id, email, api_key, instructions | inbox created (address withheld)\n"
+  ]
+ ]
+}

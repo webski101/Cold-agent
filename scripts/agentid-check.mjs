@@ -1,0 +1,2 @@
+import fs from 'node:fs'; const S = JSON.parse(fs.readFileSync(process.env.SECRETS_FILE, 'utf8'));
+for (const p of ['/apps/search?q=vercel', '/apps?limit=100']) { const r = await fetch('https://api.agentmail.to/v0' + p, { headers: { authorization: 'Bearer ' + S.agentmail_key } }); const t = await r.text(); let j; try { j = JSON.parse(t); } catch {} const a = j?.apps || j?.items; console.log(p, 'HTTP', r.status, a ? `${a.length} apps; vercel listed: ${a.some(x => /vercel/i.test(x.name + x.slug))}` : t.slice(0, 300)); }

@@ -1,0 +1,18 @@
+{
+ "id": "S0046",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n> Logged out.\n> Run `vercel deploy --temporary` to create a temporary deployment you can claim later, or `vercel login` to log in.\n",
+ "timed": [
+  [
+   300,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   435,
+   "> Logged out.\n"
+  ],
+  [
+   435,
+   "> Run `vercel deploy --temporary` to create a temporary deployment you can claim later, or `vercel login` to log in.\n"
+  ]
+ ]
+}

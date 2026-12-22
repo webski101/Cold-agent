@@ -1,0 +1,14 @@
+{
+ "id": "S0045",
+ "output": "Checking MCP server health…\n\nplugin:vercel:vercel: https://mcp.vercel.com (HTTP) - ! Needs authentication\n",
+ "timed": [
+  [
+   190,
+   "Checking MCP server health…\n\n"
+  ],
+  [
+   858,
+   "plugin:vercel:vercel: https://mcp.vercel.com (HTTP) - ! Needs authentication\n"
+  ]
+ ]
+}

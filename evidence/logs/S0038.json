@@ -1,0 +1,22 @@
+{
+ "id": "S0038",
+ "output": "button Submit request\nPOST https://vercel.com/api/appeals 400 {\"error\":{\"code\":\"bad_request\",\"message\":\"We had an issue processing your appeal. Try again later.\"}}\nurl https://vercel.com/accountrecovery | title Account recovery and appeals - Vercel\ntext: Skip to content\nProducts\nResources\nEnterprise\nPricing\nGet a Demo\nLog In\nSign Up\nAccount recovery and appeals\nUse this form to recover account access, fix sign-up issues, or appeal an account, team, project, or site restriction.\nWe had an issue processing your appeal. Try again later.\nIssue category*\nSelect an issue category\nCreate a Vercel account\nAccess an existing Vercel account\nAccess a business account, team, or project\nYour full name*\nContact email*\nWe’ll send updates to this address. It can be different from the email you used to sign up.\n​\nThis is the email I used to sign up.\nAccount creation issue*\nSelect an issue\nFurther verification required\nTry a different sign-up method\nEmail address already in use\nPhone number already in use\nShare as much of the following information as you can. Missing or incorrect details can delay review.\nWhich sign-up method(s) did you try?*\nSelect every method you tried so we can route the request correctly.\nGitHub\nGitLab\nBitbucket\nGoogle\nApple\nI haven't tried any others\nTry one of the methods above first. If none of them work, submit this request for review.\nAdditional details\nAdd any error messages, verification prompts, or sign-up steps that did not work.\nBy submitting this request, I acknowledge I have read Vercel’s Privacy Notice, and I confirm the information is accurate and complete.\nSubmit request\nAgent Stack\nAI SDK\nAI Gateway\nSandbox\nWorkflows\nConnect\nPassport\neve\nNew\nCore Platform\nBuild and deploy\nVercel CI\nNew\nFluid Compute\nContent Delivery\nVercel Blob\nObservability\nSecurity\nPlatform Security\nWAF\nBot Management\nBotID\nTools\nVercel Drop\nVercel Agent\nVercel Plugin\nAgent Skills\nDomains\nv0\nFrameworks\neve\nNew\nNext.js\nNuxt\nSvelteKit\nNitro\nTurborepo\nTanstack Start\nFastAPI\nAll frameworks\nSDKs\nVercel SDK\nWorkflow SDK\nFlags SDK\nChat SD\n",
+ "timed": [
+  [
+   828,
+   "button Submit request\n"
+  ],
+  [
+   1612,
+   "POST https://vercel.com/api/appeals 400 {\"error\":{\"code\":\"bad_request\",\"message\":\"We had an issue processing your appeal. Try again later.\"}}\n"
+  ],
+  [
+   9723,
+   "url https://vercel.com/accountrecovery | title Account recovery and appeals - Vercel\n"
+  ],
+  [
+   9726,
+   "text: Skip to content\nProducts\nResources\nEnterprise\nPricing\nGet a Demo\nLog In\nSign Up\nAccount recovery and appeals\nUse this form to recover account access, fix sign-up issues, or appeal an account, team, project, or site restriction.\nWe had an issue processing your appeal. Try again later.\nIssue category*\nSelect an issue category\nCreate a Vercel account\nAccess an existing Vercel account\nAccess a business account, team, or project\nYour full name*\nContact email*\nWe’ll send updates to this address. It can be different from the email you used to sign up.\n​\nThis is the email I used to sign up.\nAccount creation issue*\nSelect an issue\nFurther verification required\nTry a different sign-up method\nEmail address already in use\nPhone number already in use\nShare as much of the following information as you can. Missing or incorrect details can delay review.\nWhich sign-up method(s) did you try?*\nSelect every method you tried so we can route the request correctly.\nGitHub\nGitLab\nBitbucket\nGoogle\nApple\nI haven't tried any others\nTry one of the methods above first. If none of them work, submit this request for review.\nAdditional details\nAdd any error messages, verification prompts, or sign-up steps that did not work.\nBy submitting this request, I acknowledge I have read Vercel’s Privacy Notice, and I confirm the information is accurate and complete.\nSubmit request\nAgent Stack\nAI SDK\nAI Gateway\nSandbox\nWorkflows\nConnect\nPassport\neve\nNew\nCore Platform\nBuild and deploy\nVercel CI\nNew\nFluid Compute\nContent Delivery\nVercel Blob\nObservability\nSecurity\nPlatform Security\nWAF\nBot Management\nBotID\nTools\nVercel Drop\nVercel Agent\nVercel Plugin\nAgent Skills\nDomains\nv0\nFrameworks\neve\nNew\nNext.js\nNuxt\nSvelteKit\nNitro\nTurborepo\nTanstack Start\nFastAPI\nAll frameworks\nSDKs\nVercel SDK\nWorkflow SDK\nFlags SDK\nChat SD\n"
+  ]
+ ]
+}

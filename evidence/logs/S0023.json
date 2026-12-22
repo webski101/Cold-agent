@@ -1,0 +1,18 @@
+{
+ "id": "S0023",
+ "output": "inputs [\"INPUT:email:example@example.com\",\"BUTTON:submit:Continue with Email\"]\nurl https://vercel.com/signup | title Sign Up – Vercel\ntext: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nPlease try again or try a different sign up method. If you continue to have issues, please complete the account recovery form for further assistance.\nContinue with Email\n← Other Sign Up options\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\n80% faster from design to live\n~60 days to two patent-pending products\n",
+ "timed": [
+  [
+   6897,
+   "inputs [\"INPUT:email:example@example.com\",\"BUTTON:submit:Continue with Email\"]\n"
+  ],
+  [
+   7703,
+   "url https://vercel.com/signup | title Sign Up – Vercel\n"
+  ],
+  [
+   7706,
+   "text: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nPlease try again or try a different sign up method. If you continue to have issues, please complete the account recovery form for further assistance.\nContinue with Email\n← Other Sign Up options\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\n80% faster from design to live\n~60 days to two patent-pending products\n"
+  ]
+ ]
+}

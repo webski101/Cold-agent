@@ -1,0 +1,18 @@
+{
+ "id": "S0044",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n> No existing credentials found. Starting login flow...\n> \n  Visit https://vercel.com/[REDACTED:claim-or-token-url]\n\n",
+ "timed": [
+  [
+   271,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   326,
+   "> No existing credentials found. Starting login flow...\n"
+  ],
+  [
+   605,
+   "> \n  Visit https://vercel.com/[REDACTED:claim-or-token-url]\n\n"
+  ]
+ ]
+}

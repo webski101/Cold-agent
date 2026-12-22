@@ -1,0 +1,66 @@
+{
+ "id": "S0009",
+ "output": "200  15689 bytes  text/plain; charset=utf-8  /llms.txt\n404  271 bytes  text/markdown; charset=utf-8  /llms-full.txt\n200  795 bytes  text/plain; charset=utf-8  /robots.txt\n200  2315326 bytes  text/html; charset=utf-8  /AGENTS.md\n200  6033 bytes  text/markdown; charset=utf-8  /agents.md\n404  9 bytes  text/plain;charset=UTF-8  /.well-known/agent.json\n404  9 bytes  text/plain;charset=UTF-8  /.well-known/mcp.json\n200  5846 bytes  application/json  /.well-known/agent-skills/index.json\n200  2315162 bytes  text/html; charset=utf-8  /auth.md\n200  2379513 bytes  text/html; charset=utf-8  /signup.md\n200  10283 bytes  text/markdown; charset=utf-8  /get-started.md\n200  15689 bytes  text/plain; charset=utf-8  /docs/llms.txt\n\n# Vercel\n\n> Vercel is the agentic infrastructure company. As the team behind Next.js, AI SDK and eve, Vercel is the platform where humans and AI agents build, deploy and run software together. Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next.\n\nThis file indexes vercel.com for AI agents. Most vercel.com pages are available as Markdown. Add `.md` to the URL (`https://vercel.com/pricing.md`), or request the usual URL with the HTTP header `Accept: text/markdown`.\n\n**When to use Vercel:**\n\n- Deploy and scale websites, web apps, APIs, backends, and AI agents from Git or the Vercel CLI.\n- Run backends, background workers, queues, and durable workflows in the cloud.\n- Automate projects, deployments, domains, and account resources through the Vercel REST API or SDK.\n- Connect an AI assistant to Vercel projects, deployments, logs, and documentation through Vercel MCP.\n- Route AI requests to 400+ models through AI Gateway.\n- Run agent code, commands, and evals in isolated Vercel Sandboxes.\n\n**How agents can use this index:**\n\n- To find a product, check the [product taxonomy](https://vercel.com/docs/taxonomy.json) first. It lists names, aliases, and deprecations, with docs links, summaries, and release stages when available. Use the [docs sitemap](https://vercel.com/docs/sitemap.md) for pages the taxonomy doesn't cover.\n- For REST API calls, read the OpenAPI description and authentication guide first. Ask for approval before changing account resources.\n- For Vercel MCP, use an OAuth-capable MCP client and let the user authorize access to their Vercel account.\n- To search from a terminal without logging in, run `npx vercel@latest docs search \"<query>\"` for the docs and `npx vercel@latest kb search \"<query>\"` for Knowledge Base guides.\n\n## Start here\n\n- [Vercel overview](https://vercel.com/home.md): The homepage as Markdown.\n- [Set up Vercel in a coding agent](https://vercel.com/get-started.md): The agent setup playbook for the CLI, plugin, skills, and MCP.\n- [Documentation](https://vercel.com/docs.md): Product guides and reference.\n- [Pricing](https://vercel.com/pricing.md): Hobby: Free plan to deploy and host projects. Pro: A $20 monthly platform fee with one deploying seat and $20 of usage credit, plus charges for extra seats and usage. Enterprise: Custom pricing.\n- [Hobby plan](https://vercel.com/docs/plans/hobby.md): Free plan to deploy and host projects.\n- [Enterprise](https://vercel.com/enterprise.md): The Enterp",
+ "timed": [
+  [
+   128,
+   "200  15689 bytes  text/plain; charset=utf-8  /llms.txt\n"
+  ],
+  [
+   386,
+   "404  271 bytes  text/markdown; charset=utf-8  /llms-full.txt\n"
+  ],
+  [
+   511,
+   "200  795 bytes  text/plain; charset=utf-8  /robots.txt\n"
+  ],
+  [
+   1557,
+   "200  2315326 bytes  text/html; charset=utf-8  /AGENTS.md\n"
+  ],
+  [
+   1779,
+   "200  6033 bytes  text/markdown; charset=utf-8  /agents.md\n"
+  ],
+  [
+   1946,
+   "404  9 bytes  text/plain;charset=UTF-8  /.well-known/agent.json\n"
+  ],
+  [
+   2083,
+   "404  9 bytes  text/plain;charset=UTF-8  /.well-known/mcp.json\n"
+  ],
+  [
+   2453,
+   "200  5846 bytes  application/json  /.well-known/agent-skills/index.json\n"
+  ],
+  [
+   3710,
+   "200  2315162 bytes  text/html; charset=utf-8  /auth.md\n"
+  ],
+  [
+   4955,
+   "200  2379513 bytes  text/html; charset=utf-8  /signup.md\n"
+  ],
+  [
+   5072,
+   "200  10283 bytes  text/markdown; charset=utf-8  /get-started.md\n"
+  ],
+  [
+   5214,
+   "200  15689 bytes  text/plain; charset=utf-8  /docs/llms.txt\n"
+  ],
+  [
+   5215,
+   "\n"
+  ],
+  [
+   5313,
+   "# Vercel\n\n> Vercel is the agentic infrastructure company. As the team behind Next.js, AI SDK and eve, Vercel is the platform where humans and AI agents build, deploy and run software together. Vercel is trusted by Meta, OpenAI, Ramp, and millions of developers worldwide to ship what’s next.\n\nThis file indexes vercel.com for AI agents. Most vercel.com pages are available as Markdown. Add `.md` to the URL (`https://vercel.com/pricing.md`), or request the usual URL with the HTTP header `Accept: text/markdown`.\n\n**When to use Vercel:**\n\n- Deploy and scale websites, web apps, APIs, backends, and AI agents from Git or the Vercel CLI.\n- Run backends, background workers, queues, and durable workflows in the cloud.\n- Automate projects, deployments, domains, and account resources through the Vercel REST API or SDK.\n- Connect an AI assistant to Vercel projects, deployments, logs, and documentation through Vercel MCP.\n- Route AI requests to 400+ models through AI Gateway.\n- Run agent code, commands, and evals in isolated Vercel Sandboxes.\n\n**How agents can use this index:**\n\n- To find a product, check the [product taxonomy](https://vercel.com/docs/taxonomy.json) first. It lists names, aliases, and deprecations, with docs links, summaries, and release stages when available. Use the [docs sitemap](https://vercel.com/docs/sitemap.md) for pages the taxonomy doesn't cover.\n- For REST API calls, read the OpenAPI description and authentication guide first. Ask for approval before changing account resources.\n- For Vercel MCP, use an OAuth-capable MCP client and let the user authorize access to their Vercel account.\n- To search from a terminal without logging in, run `npx vercel@latest docs search \"<query>\"` for the docs and `npx vercel@latest kb search \"<query>\"` for Knowledge Base guides.\n\n## Start here\n\n- [Vercel overview](https://vercel.com/home.md): The homepage as Markdown.\n- [Set up Vercel in a coding agent](https://vercel.com/get-started.md): The agent setup playbook for the CLI, plugin, skills, and MCP.\n- [Documentation](https://vercel.com/docs.md): Product guides and reference.\n- [Pricing](https://vercel.com/pricing.md): Hobby: Free plan to deploy and host projects. Pro: A $20 monthly platform fee with one deploying seat and $20 of usage credit, plus charges for extra seats and usage. Enterprise: Custom pricing.\n- [Hobby plan](https://vercel.com/docs/plans/hobby.md): Free plan to deploy and host projects.\n"
+  ],
+  [
+   5313,
+   "- [Enterprise](https://vercel.com/enterprise.md): The Enterp"
+  ]
+ ]
+}

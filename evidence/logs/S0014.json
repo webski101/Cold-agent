@@ -1,0 +1,10 @@
+{
+ "id": "S0014",
+ "output": "bash: line 1: vercel: command not found\n",
+ "timed": [
+  [
+   6,
+   "bash: line 1: vercel: command not found\n"
+  ]
+ ]
+}

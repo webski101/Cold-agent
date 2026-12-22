@@ -1,0 +1,42 @@
+{
+ "id": "S0052",
+ "output": "homepage HTML: 617792 bytes, mentions of get-started.md: 0\nhomepage Markdown: 15301 bytes, mentions of get-started.md: 2\ndocs footer says: For agent-facing discovery, including API and MCP surfaces, see [/agents.md](/agents.md)\nagents.md title: # Build and run agents on Vercel\nagents.md mentions of MCP: 0, REST API: 0, get-started: 0\n/AGENTS.md -> HTTP 200, 2315255 bytes, text/html; charset=utf-8, title: Vercel\n/auth.md -> HTTP 200, 2315186 bytes, text/html; charset=utf-8, title: Vercel\n/signup.md -> HTTP 200, 2379509 bytes, text/html; charset=utf-8, title: Vercel\n/this-does-not-exist.md -> HTTP 200, 2316166 bytes, text/html; charset=utf-8, title: Vercel\n",
+ "timed": [
+  [
+   712,
+   "homepage HTML: 617792 bytes, mentions of get-started.md: 0\n"
+  ],
+  [
+   716,
+   "homepage Markdown: 15301 bytes, mentions of get-started.md: 2\n"
+  ],
+  [
+   717,
+   "docs footer says: For agent-facing discovery, including API and MCP surfaces, see [/agents.md](/agents.md)\n"
+  ],
+  [
+   719,
+   "agents.md title: # Build and run agents on Vercel\n"
+  ],
+  [
+   725,
+   "agents.md mentions of MCP: 0, REST API: 0, get-started: 0\n"
+  ],
+  [
+   1407,
+   "/AGENTS.md -> HTTP 200, 2315255 bytes, text/html; charset=utf-8, title: Vercel\n"
+  ],
+  [
+   1925,
+   "/auth.md -> HTTP 200, 2315186 bytes, text/html; charset=utf-8, title: Vercel\n"
+  ],
+  [
+   2647,
+   "/signup.md -> HTTP 200, 2379509 bytes, text/html; charset=utf-8, title: Vercel\n"
+  ],
+  [
+   3054,
+   "/this-does-not-exist.md -> HTTP 200, 2316166 bytes, text/html; charset=utf-8, title: Vercel\n"
+  ]
+ ]
+}

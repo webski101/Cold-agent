@@ -1,0 +1,31 @@
+{
+  "name": "cold-agent",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "viem": "^2.58.15"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/martian-mono": "^5.3.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "scripts": {
+    "prepare-evidence": "node scripts/publish-evidence.mjs",
+    "dev": "npm run prepare-evidence && next dev",
+    "build": "npm run prepare-evidence && next build",
+    "verify": "node scripts/verify.mjs",
+    "og": "node scripts/og.mjs"
+  },
+  "description": "An AI agent tries Vercel's agentic onboarding from a clean start, with hash-chained evidence. For poidh bounty #1626."
+}

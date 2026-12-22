@@ -1,0 +1,30 @@
+{
+ "id": "S0041",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n\n  Vercel plugin\n> Success! Updated the Vercel plugin\n  Installed the Vercel plugin for Claude Code v0.56.0.\n{\n  \"status\": \"ok\",\n  \"reason\": \"plugin_installed\",\n  \"message\": \"Installed the Vercel plugin for Claude Code v0.56.0.\",\n  \"plugins\": [\n    {\n      \"status\": \"installed\",\n      \"message\": \"Installed the Vercel plugin for Claude Code v0.56.0.\",\n      \"agent\": \"claude-code\",\n      \"name\": \"Claude Code\"\n    },\n    {\n      \"status\": \"not_detected\",\n      \"message\": \"Codex was not detected on this machine.\",\n      \"agent\": \"codex\",\n      \"name\": \"Codex\"\n    },\n    {\n      \"status\": \"not_detected\",\n      \"message\": \"OpenCode was not detected on this machine.\",\n      \"agent\": \"opencode\",\n      \"name\": \"OpenCode\"\n    }\n  ]\n}\n\n✓ Setup complete\n  Vercel plugin   Installed for Claude Code\n",
+ "timed": [
+  [
+   300,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   425,
+   "\n  Vercel plugin\n"
+  ],
+  [
+   3629,
+   "> Success! Updated the Vercel plugin\n"
+  ],
+  [
+   4404,
+   "  Installed the Vercel plugin for Claude Code v0.56.0.\n"
+  ],
+  [
+   4455,
+   "{\n  \"status\": \"ok\",\n  \"reason\": \"plugin_installed\",\n  \"message\": \"Installed the Vercel plugin for Claude Code v0.56.0.\",\n  \"plugins\": [\n    {\n      \"status\": \"installed\",\n      \"message\": \"Installed the Vercel plugin for Claude Code v0.56.0.\",\n      \"agent\": \"claude-code\",\n      \"name\": \"Claude Code\"\n    },\n    {\n      \"status\": \"not_detected\",\n      \"message\": \"Codex was not detected on this machine.\",\n      \"agent\": \"codex\",\n      \"name\": \"Codex\"\n    },\n    {\n      \"status\": \"not_detected\",\n      \"message\": \"OpenCode was not detected on this machine.\",\n      \"agent\": \"opencode\",\n      \"name\": \"OpenCode\"\n    }\n  ]\n}\n"
+  ],
+  [
+   4456,
+   "\n✓ Setup complete\n  Vercel plugin   Installed for Claude Code\n"
+  ]
+ ]
+}

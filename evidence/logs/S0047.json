@@ -1,0 +1,14 @@
+{
+ "id": "S0047",
+ "output": "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n> \n  Visit [REDACTED:signup_url] to create your account with [REDACTED:inbox] (device code [REDACTED:device_code]).\n\n",
+ "timed": [
+  [
+   236,
+   "<claude-code-hint v=\"1\" type=\"plugin\" value=\"vercel@claude-plugins-official\" />\n"
+  ],
+  [
+   889,
+   "> \n  Visit [REDACTED:signup_url] to create your account with [REDACTED:inbox] (device code [REDACTED:device_code]).\n\n"
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "S0024",
+ "output": "POST https://vercel.com/api/stream/internal 200 {\n  \"message\": \"Message received!\",\n  \"success\": true\n}\nPOST https://vercel.com/api/stream/internal 200 {\n  \"message\": \"Message received!\",\n  \"success\": true\n}\nPOST https://vercel.com/api/stream/internal 200 {\n  \"message\": \"Message received!\",\n  \"success\": true\n}\nPOST https://vercel.com/signup 200 0:{\"a\":\"$@1\",\"q\":\"?email=[REDACTED:inbox_local]%40agentmail.to&autoSubmit=1&next=%2Foauth%2Fdevice%3Fuser_code%3D[REDACTED:device_code]\",\"i\":false}\n1:{\"code\":\"unknown_error\",\"message\":\"Please try again later or use a different signup method.\"}\n\nurl https://vercel.com/signup | title Sign Up – Vercel\ntext: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nPlease try again or try a different sign up method. If you continue to have issues, please complete the account recovery form for further assistance.\nContinue with Email\n← Other Sign Up options\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\nMillions of concurrent sandbox executions\n20× lower retry rate for AI requests\n",
+ "timed": [
+  [
+   525,
+   "POST https://vercel.com/api/stream/internal 200 {\n  \"message\": \"Message received!\",\n  \"success\": true\n}\n"
+  ],
+  [
+   543,
+   "POST https://vercel.com/api/stream/internal 200 {\n  \"message\": \"Message received!\",\n  \"success\": true\n}\n"
+  ],
+  [
+   611,
+   "POST https://vercel.com/api/stream/internal 200 {\n  \"message\": \"Message received!\",\n  \"success\": true\n}\n"
+  ],
+  [
+   1029,
+   "POST https://vercel.com/signup 200 0:{\"a\":\"$@1\",\"q\":\"?email=[REDACTED:inbox_local]%40agentmail.to&autoSubmit=1&next=%2Foauth%2Fdevice%3Fuser_code%3D[REDACTED:device_code]\",\"i\":false}\n1:{\"code\":\"unknown_error\",\"message\":\"Please try again later or use a different signup method.\"}\n\n"
+  ],
+  [
+   9068,
+   "url https://vercel.com/signup | title Sign Up – Vercel\n"
+  ],
+  [
+   9073,
+   "text: Skip to content\nLog In\nYour first deploy\nis just a sign-up away.\nPlease try again or try a different sign up method. If you continue to have issues, please complete the account recovery form for further assistance.\nContinue with Email\n← Other Sign Up options\nBy continuing with a sign-up method, you agree to Vercel Terms of Service and Privacy Notice.\nMillions of concurrent sandbox executions\n20× lower retry rate for AI requests\n"
+  ]
+ ]
+}

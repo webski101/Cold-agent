@@ -1,0 +1,30 @@
+{
+ "id": "S0003",
+ "output": "vercel on PATH: none\nvc on PATH: none\nenv vars with vercel in the name: 0\nabsent /root/.vercel\nabsent /root/.local/share/com.vercel.cli\nabsent /root/.config/com.vercel.cli\nabsent /root/.cache/com.vercel.cli\nabsent /root/.now\n.vercel folders on disk: 0\nClaude Code MCP servers naming vercel: 0\n",
+ "timed": [
+  [
+   6,
+   "vercel on PATH: none\n"
+  ],
+  [
+   6,
+   "vc on PATH: none\n"
+  ],
+  [
+   9,
+   "env vars with vercel in the name: 0\n"
+  ],
+  [
+   9,
+   "absent /root/.vercel\nabsent /root/.local/share/com.vercel.cli\nabsent /root/.config/com.vercel.cli\nabsent /root/.cache/com.vercel.cli\nabsent /root/.now\n"
+  ],
+  [
+   261,
+   ".vercel folders on disk: 0\n"
+  ],
+  [
+   847,
+   "Claude Code MCP servers naming vercel: 0\n"
+  ]
+ ]
+}

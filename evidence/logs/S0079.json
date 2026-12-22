@@ -1,0 +1,10 @@
+{
+ "id": "S0079",
+ "output": "| Model | Base input tokens | 5m cache writes | 1h cache writes | Cache hits and refreshes | Output tokens |\n| Claude Opus 5.6 | $4 / MTok | $5 / MTok | $8 / MTok | $0.20 / MTok<sup>2</sup> | $20 / MTok |\n| Model | Cache hit multiplier | Cache hit price per million tokens |\n",
+ "timed": [
+  [
+   140,
+   "| Model | Base input tokens | 5m cache writes | 1h cache writes | Cache hits and refreshes | Output tokens |\n| Claude Opus 5.6 | $4 / MTok | $5 / MTok | $8 / MTok | $0.20 / MTok<sup>2</sup> | $20 / MTok |\n| Model | Cache hit multiplier | Cache hit price per million tokens |\n"
+  ]
+ ]
+}

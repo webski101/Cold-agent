@@ -1,0 +1,18 @@
+{
+ "id": "S0015",
+ "output": "\nadded 13 packages in 12s\nVercel CLI 69.8.0 (native)\n69.8.0\n",
+ "timed": [
+  [
+   12243,
+   "\nadded 13 packages in 12s\n"
+  ],
+  [
+   12369,
+   "Vercel CLI 69.8.0 (native)\n"
+  ],
+  [
+   12369,
+   "69.8.0\n"
+  ]
+ ]
+}

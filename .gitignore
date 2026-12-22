@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.vercel
+.env*
+evidence/raw/
+*.tsbuildinfo
+next-env.d.ts
+public/evidence/
