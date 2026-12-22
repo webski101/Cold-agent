@@ -1,0 +1,34 @@
+{
+ "id": "S0097",
+ "output": "ok   contract bounty 640 is website bounty 1626\nok   bounty is open and no vote is running\nok   claimant is not the issuer\nok   metadata and image resolve\nok   live site answers\nok   simulation passed\ntx 0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399\n{\n \"tx\": \"0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399\",\n \"status\": \"success\",\n \"claim_onchain_id\": \"5913\",\n \"fee_eth\": \"0.000008577344046874\",\n \"uri\": \"https://gateway.pinata.cloud/ipfs/QmVZGfHi5mhuki5b79o545cgZ6kQ6g4pe61myQZbcKMMCG\",\n \"image\": \"https://gateway.pinata.cloud/ipfs/QmbxHGS4WZDQ5SVgQuceLZhL1dYRBbRokkmRdLHxACmpMa\"\n}\n",
+ "timed": [
+  [
+   642,
+   "ok   contract bounty 640 is website bounty 1626\n"
+  ],
+  [
+   678,
+   "ok   bounty is open and no vote is running\nok   claimant is not the issuer\n"
+  ],
+  [
+   10435,
+   "ok   metadata and image resolve\n"
+  ],
+  [
+   10567,
+   "ok   live site answers\n"
+  ],
+  [
+   10677,
+   "ok   simulation passed\n"
+  ],
+  [
+   11011,
+   "tx 0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399\n"
+  ],
+  [
+   11641,
+   "{\n \"tx\": \"0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399\",\n \"status\": \"success\",\n \"claim_onchain_id\": \"5913\",\n \"fee_eth\": \"0.000008577344046874\",\n \"uri\": \"https://gateway.pinata.cloud/ipfs/QmVZGfHi5mhuki5b79o545cgZ6kQ6g4pe61myQZbcKMMCG\",\n \"image\": \"https://gateway.pinata.cloud/ipfs/QmbxHGS4WZDQ5SVgQuceLZhL1dYRBbRokkmRdLHxACmpMa\"\n}\n"
+  ]
+ ]
+}

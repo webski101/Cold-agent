@@ -1,0 +1,70 @@
+{
+ "id": "S0103",
+ "output": "ok   390px: HTTP 200\nok   390px: no sideways scroll \nok   390px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\nok   390px: anchor transaction linked\nok   390px: bounty link present\nok   390px: wall filter works\nok   390px: citation opens its step\nok   390px: replay runs in real time (2.6 s / 6.7 s)\nok   390px: no page errors \nok   1440px: HTTP 200\nok   1440px: no sideways scroll \nok   1440px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\nok   1440px: anchor transaction linked\nok   1440px: bounty link present\nok   1440px: wall filter works\nok   1440px: citation opens its step\nok   1440px: replay runs in real time (2.6 s / 6.7 s)\nok   1440px: no page errors \n",
+ "timed": [
+  [
+   1580,
+   "ok   390px: HTTP 200\n"
+  ],
+  [
+   1611,
+   "ok   390px: no sideways scroll \n"
+  ],
+  [
+   1643,
+   "ok   390px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\n"
+  ],
+  [
+   1646,
+   "ok   390px: anchor transaction linked\n"
+  ],
+  [
+   1648,
+   "ok   390px: bounty link present\n"
+  ],
+  [
+   1708,
+   "ok   390px: wall filter works\n"
+  ],
+  [
+   2460,
+   "ok   390px: citation opens its step\n"
+  ],
+  [
+   7567,
+   "ok   390px: replay runs in real time (2.6 s / 6.7 s)\nok   390px: no page errors \n"
+  ],
+  [
+   9569,
+   "ok   1440px: HTTP 200\n"
+  ],
+  [
+   9595,
+   "ok   1440px: no sideways scroll \n"
+  ],
+  [
+   9614,
+   "ok   1440px: og:image is https://quick-crystal-fuysi11.tmp.now/og.png\n"
+  ],
+  [
+   9616,
+   "ok   1440px: anchor transaction linked\n"
+  ],
+  [
+   9618,
+   "ok   1440px: bounty link present\n"
+  ],
+  [
+   9692,
+   "ok   1440px: wall filter works\n"
+  ],
+  [
+   10441,
+   "ok   1440px: citation opens its step\n"
+  ],
+  [
+   15015,
+   "ok   1440px: replay runs in real time (2.6 s / 6.7 s)\nok   1440px: no page errors \n"
+  ]
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "S0096",
+ "output": "ok   contract bounty 640 is website bounty 1626\nok   bounty is open and no vote is running\nok   claimant is not the issuer\nok   metadata and image resolve\nok   live site answers\nok   simulation passed\n",
+ "timed": [
+  [
+   714,
+   "ok   contract bounty 640 is website bounty 1626\n"
+  ],
+  [
+   747,
+   "ok   bounty is open and no vote is running\nok   claimant is not the issuer\n"
+  ],
+  [
+   7466,
+   "ok   metadata and image resolve\n"
+  ],
+  [
+   7675,
+   "ok   live site answers\n"
+  ],
+  [
+   7783,
+   "ok   simulation passed\n"
+  ]
+ ]
+}
