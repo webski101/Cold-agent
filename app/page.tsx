@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import { Ref } from '@/components/Ref'; import { Strip } from '@/components/Strip'; import { Timeline } from '@/components/Timeline'; import { Replay, type Cast } from '@/components/Replay'; import { Countdown } from '@/components/Countdown';
 import { anchor, chain, head, log, rows, secs, site, span, step, usage } from '@/lib/evidence';
-const BOUNTY = 'https://poidh.xyz/base/bounty/1626', REPO = 'https://github.com/webski101/Cold-agent';
+const BOUNTY = 'https://poidh.xyz/base/bounty/1626', CLONE = 'https://github.com/webski101/Cold-agent', REPO = CLONE + '/tree/main';
 const cast = (id: string, name: string): Cast => { const s = step(id); return { id, name, cmd: s.action.replace(/^bash -c '(.*)'$/s, '$1'), ms: s.duration_ms, exit: String(s.exit_code), timed: log(id).timed }; };
 const R = ({ ids }: { ids: string[] }) => <span className="refs">{ids.map((i, n) => <Fragment key={i}>{n > 0 && ' '}<Ref id={i} /></Fragment>)}</span>;
 
@@ -128,7 +128,7 @@ export default function Page() {
         <div className="two">
           <div>
             <p>Every step carries the hash of the one before it, so changing an old step breaks the chain. The script also rechecks each log and screenshot.</p>
-            <pre className="term">{`git clone ${REPO}\ncd Cold-agent\nnode scripts/verify.mjs`}</pre>
+            <pre className="term">{`git clone -b main ${CLONE}\ncd Cold-agent\nnode scripts/verify.mjs`}</pre>
             <p><a href="/evidence/steps.jsonl">Read the raw chain</a> · {chain.length} entries in this build, ending at {head.id}</p>
           </div>
           <div>

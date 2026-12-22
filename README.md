@@ -15,7 +15,7 @@ This repo holds the report site, the recorder and all the evidence. It was made 
 ## Check the evidence
 
 ```bash
-git clone https://github.com/webski101/Cold-agent
+git clone -b main https://github.com/webski101/Cold-agent
 cd Cold-agent
 node scripts/verify.mjs
 ```

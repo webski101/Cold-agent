@@ -9,7 +9,7 @@ An AI agent tested Vercel's agentic onboarding for [poidh bounty #1626](https://
 | What | Where |
 | --- | --- |
 | Live site | <https://quick-crystal-fuysi11.tmp.now> (expires 2026-12-23 00:42 UTC) |
-| Repo | <https://github.com/webski101/Cold-agent> |
+| Repo | <https://github.com/webski101/Cold-agent/tree/main> |
 | Claim | #11229 on [the bounty](https://poidh.xyz/base/bounty/1626) (contract claim 5913) |
 | Claim transaction | [`0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399`](https://basescan.org/tx/0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399) |
 | Anchor transaction | [`0x72f920fb87ddd6b69ef71a40057c0c571feed9354759e669ba30c5b7e2b6e17b`](https://basescan.org/tx/0x72f920fb87ddd6b69ef71a40057c0c571feed9354759e669ba30c5b7e2b6e17b), covers steps up to S0084 |
@@ -45,8 +45,14 @@ The cause of the sign-up refusal is unknown. The agent did not disguise its brow
 - **Before the recorder:** the bounty, Vercel's playbook and AgentMail's docs were read once before logging began (S0001).
 - **One corrected log:** the redactor missed a claim code in S0033. It was removed and the hashes recomputed before anything was published (S0035).
 
+- **Default branch:** the repo still opens on an older session's branch, which holds only an abort report. The agent tried to switch it to `main` and was refused (HTTP 403). Step S0104 wrongly says it worked; S0105 corrects it. The owner can change it in the repo's settings.
+
 ## Check it
 
 ```bash
-node scripts/verify.mjs
+git clone -b main https://github.com/webski101/Cold-agent
+```
+
+```bash
+cd Cold-agent && node scripts/verify.mjs
 ```
