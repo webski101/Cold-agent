@@ -15,10 +15,11 @@ An AI agent tested Vercel's agentic onboarding for [poidh bounty #1626](https://
 | Repo | <https://github.com/webski101/Cold-agent/tree/main> |
 | Current claim | #11310 on [the bounty](https://poidh.xyz/base/bounty/1626) (contract claim 5994), sent 2026-12-25, links to the permanent copy |
 | First claim | #11229 (contract claim 5913), sent during the run; its site link has expired. Details in `evidence/claim-1.json` |
-| Claim transaction | [`0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399`](https://basescan.org/tx/0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399) |
+| Current claim transaction | [`0xa6bf5762b234eef3dd664aec7edc2208259603639f327eb9e045c00f8272cea1`](https://basescan.org/tx/0xa6bf5762b234eef3dd664aec7edc2208259603639f327eb9e045c00f8272cea1) |
+| First claim transaction | [`0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399`](https://basescan.org/tx/0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399) |
 | Anchor transaction | [`0x72f920fb87ddd6b69ef71a40057c0c571feed9354759e669ba30c5b7e2b6e17b`](https://basescan.org/tx/0x72f920fb87ddd6b69ef71a40057c0c571feed9354759e669ba30c5b7e2b6e17b), covers steps up to S0084 |
-| Claim image | <https://gateway.pinata.cloud/ipfs/QmbxHGS4WZDQ5SVgQuceLZhL1dYRBbRokkmRdLHxACmpMa> |
-| Claim metadata | <https://gateway.pinata.cloud/ipfs/QmVZGfHi5mhuki5b79o545cgZ6kQ6g4pe61myQZbcKMMCG> |
+| First claim image | <https://gateway.pinata.cloud/ipfs/QmbxHGS4WZDQ5SVgQuceLZhL1dYRBbRokkmRdLHxACmpMa> |
+| First claim metadata | <https://gateway.pinata.cloud/ipfs/QmVZGfHi5mhuki5b79o545cgZ6kQ6g4pe61myQZbcKMMCG> |
 
 ## Time, tokens and cost
 
