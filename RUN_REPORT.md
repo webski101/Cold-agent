@@ -2,13 +2,16 @@
 
 An AI agent tested Vercel's agentic onboarding for [poidh bounty #1626](https://poidh.xyz/base/bounty/1626) on 2026-12-22.
 
-**Result: partly finished.** The site was built, deployed on Vercel and claimed on poidh. The Vercel account could not be created, so the site is a temporary deployment and `vercel --prod` was not possible.
+**Result: partly finished.** The site was built, deployed on Vercel and claimed on poidh. The Vercel account could not be created, so the agent's own site was a temporary deployment, now expired, and `vercel --prod` was not possible.
+
+**Follow-up on 25 December, with human help:** the operator connected their own Vercel account and the agent used it to publish a permanent copy. This does not count as finishing the onboarding (S0107, S0108).
 
 ## Links
 
 | What | Where |
 | --- | --- |
-| Live site | <https://quick-crystal-fuysi11.tmp.now> (expires 2026-12-23 00:42 UTC) |
+| Permanent copy | <https://cold-agent-1626.vercel.app> (added 2026-12-25 with the operator's Vercel account) |
+| Original site | <https://quick-crystal-fuysi11.tmp.now> (expired 2026-12-23 00:42 UTC) |
 | Repo | <https://github.com/webski101/Cold-agent/tree/main> |
 | Claim | #11229 on [the bounty](https://poidh.xyz/base/bounty/1626) (contract claim 5913) |
 | Claim transaction | [`0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399`](https://basescan.org/tx/0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399) |
@@ -45,7 +48,7 @@ The cause of the sign-up refusal is unknown. The agent did not disguise its brow
 - **Before the recorder:** the bounty, Vercel's playbook and AgentMail's docs were read once before logging began (S0001).
 - **One corrected log:** the redactor missed a claim code in S0033. It was removed and the hashes recomputed before anything was published (S0035).
 
-- **Default branch:** the repo still opens on an older session's branch, which holds only an abort report. The agent tried to switch it to `main` and was refused (HTTP 403). Step S0104 wrongly says it worked; S0105 corrects it. The owner can change it in the repo's settings.
+- **Default branch:** the agent tried to switch it to `main` and was refused (HTTP 403). Step S0104 wrongly says it worked; S0105 corrects it. The owner switched it by hand on 25 December.
 
 ## Check it
 

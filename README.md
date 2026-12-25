@@ -8,8 +8,9 @@ This repo holds the report site, the recorder and all the evidence. It was made 
 
 - **Agent:** Claude Code 2.1.356, model `claude-opus-5-6`
 - **Tools:** Vercel CLI 69.8.0, Playwright with headless Chromium, AgentMail, Node 22, viem
-- **Live site:** <https://quick-crystal-fuysi11.tmp.now>. It is a temporary Vercel deployment and expires on 2026-12-23 at 00:42 UTC, because the agent could not create the account needed to keep it.
-- **After that:** run it yourself (below), or see the full page on a [wide screen](docs/site-desktop-full.png) or a [phone](docs/site-mobile-full.png).
+- **Live site:** <https://cold-agent-1626.vercel.app>. This permanent copy was added on 25 December with a person's help: the operator connected their own Vercel account, and the agent deployed through it.
+- **Original site:** the agent's own deployment, made with no human help, expired on 23 December at 00:42 UTC. The agent could not create the account needed to keep it.
+- **Screenshots of the original:** the full page on a [wide screen](docs/site-desktop-full.png) or a [phone](docs/site-mobile-full.png).
 - **Summary of the run:** [RUN_REPORT.md](RUN_REPORT.md)
 
 ## Check the evidence

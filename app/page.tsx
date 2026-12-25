@@ -1,6 +1,6 @@
 import { Fragment } from 'react';
-import { Ref } from '@/components/Ref'; import { Strip } from '@/components/Strip'; import { Timeline } from '@/components/Timeline'; import { Replay, type Cast } from '@/components/Replay'; import { Countdown } from '@/components/Countdown';
-import { anchor, chain, head, log, rows, secs, site, span, step, usage } from '@/lib/evidence';
+import { Ref } from '@/components/Ref'; import { Strip } from '@/components/Strip'; import { Timeline } from '@/components/Timeline'; import { Replay, type Cast } from '@/components/Replay'; 
+import { anchor, chain, head, log, rows, secs, span, step, usage } from '@/lib/evidence';
 const BOUNTY = 'https://poidh.xyz/base/bounty/1626', CLONE = 'https://github.com/webski101/Cold-agent', REPO = CLONE + '/tree/main';
 const cast = (id: string, name: string): Cast => { const s = step(id); return { id, name, cmd: s.action.replace(/^bash -c '(.*)'$/s, '$1'), ms: s.duration_ms, exit: String(s.exit_code), timed: log(id).timed }; };
 const R = ({ ids }: { ids: string[] }) => <span className="refs">{ids.map((i, n) => <Fragment key={i}>{n > 0 && ' '}<Ref id={i} /></Fragment>)}</span>;
@@ -14,7 +14,7 @@ const walls = [
     w: 'Workaround: none. The agent did not resubmit.', wids: ['S0039'] },
   { t: 'Keeping a temporary deploy needs an account', shot: '05-claim', ids: ['S0032', 'S0051'],
     p: 'The claim link opens the same sign-up page. Redeploying updates the site but does not reset the 60 minute clock.',
-    w: 'Workaround: this site is itself a temporary deployment, and the repo keeps the permanent copy.', wids: ['S0050'] },
+    w: 'Workaround: none for the agent alone. It shipped its report as a temporary deployment, which expired. This copy needed a person’s account.', wids: ['S0050', 'S0107'] },
   { t: 'MCP stops at the login', shot: null, ids: ['S0043', 'S0044', 'S0045', 'S0046'],
     p: 'The plugin registered the Vercel MCP server, but every call needs a signed-in Vercel user, so the agent could not run list_teams. vercel mcp started a browser login and waited until the agent cut it off at 45 seconds.',
     w: 'Workaround: vercel docs search works with no login and covered the documentation part.', wids: ['S0026'] },
@@ -57,10 +57,10 @@ export default function Page() {
           <div><dt>Agent</dt><dd>Claude Code 2.1.356</dd></div>
           <div><dt>Model</dt><dd>{model}</dd></div>
           <div><dt>Tools</dt><dd>Vercel CLI 69.8.0, Playwright with headless Chromium, AgentMail, Node 22, viem</dd></div>
-          <div><dt>Human help during the run</dt><dd>None. A person wrote the brief and set two keys beforehand.</dd></div>
+          <div><dt>Human help</dt><dd>None during the run on 22 December. A person wrote the brief and set two keys before it, and lent a Vercel account for this copy after it.</dd></div>
         </dl>
       </header>
-      {site.expiresAt && <p className="expiry band">You are looking at one of those temporary deployments. It expires <b><Countdown expiresAt={site.expiresAt} /></b>. The <a href={REPO}>repo</a> keeps the source and all evidence.</p>}
+      <div className="expiry band"><p><b>This permanent copy was added on 25 December with a person’s help.</b> The operator connected their own Vercel account, and the agent deployed this page through it. The agent’s own site, made with no human help, expired on 23 December at 00:42 UTC. <R ids={['S0082', 'S0107', 'S0108']} /></p></div>
 
       <section className="band" id="clean">
         <h2>It started clean</h2>
@@ -110,7 +110,7 @@ export default function Page() {
           <div><dd>${usage.estimated_usd.toFixed(2)}</dd><dt>Estimated model cost at list prices, not a bill <R ids={['S0079']} /></dt></div>
           <div><dd>$0</dd><dt>Paid to Vercel and AgentMail</dt></div>
         </dl>
-        <p className="sub">Tokens were counted at {usage.measured_at.slice(11, 16)} UTC, just before this build, so the final total is a little higher. The Base network fee for the anchor{anchor ? ` was ${Number(anchor.fee_eth).toFixed(8)} ETH` : ' comes on top'}.</p>
+        <p className="sub">Tokens were counted at {usage.measured_at.slice(11, 16)} UTC on 22 December, near the end of the run, so the full total is a little higher. The Base network fee for the anchor{anchor ? ` was ${Number(anchor.fee_eth).toFixed(8)} ETH` : ' comes on top'}.</p>
       </section>
 
       <section className="band" id="fixes">
@@ -141,7 +141,7 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <footer className="band"><p>Built and deployed by an AI agent for <a href={BOUNTY}>poidh bounty #1626</a>. MIT licensed. <a href={REPO}>Source on GitHub</a>. Not affiliated with Vercel.</p></footer>
+      <footer className="band"><p>Built by an AI agent for <a href={BOUNTY}>poidh bounty #1626</a>. MIT licensed. <a href={REPO}>Source on GitHub</a>. Not affiliated with Vercel.</p></footer>
     </main>
   );
 }
