@@ -1,8 +1,8 @@
 {
- "tx": "0x2d7924cf96fdad7e1f72e828603c590b26db2eae9d04af779b1df9000845d399",
+ "tx": "0xa6bf5762b234eef3dd664aec7edc2208259603639f327eb9e045c00f8272cea1",
  "status": "success",
- "claim_onchain_id": "5913",
- "fee_eth": "0.000008577344046874",
- "uri": "https://gateway.pinata.cloud/ipfs/QmVZGfHi5mhuki5b79o545cgZ6kQ6g4pe61myQZbcKMMCG",
- "image": "https://gateway.pinata.cloud/ipfs/QmbxHGS4WZDQ5SVgQuceLZhL1dYRBbRokkmRdLHxACmpMa"
+ "claim_onchain_id": "5994",
+ "fee_eth": "0.000009393691278675",
+ "uri": "https://gateway.pinata.cloud/ipfs/QmWrd6NDs4WLSntaTmFQthNGAguRawxtAcrQidAZsWVAsR",
+ "image": "https://gateway.pinata.cloud/ipfs/QmRFQEDnNXnit1VA1bhw3zhXVhuoTT4NF971Xwd4DMHyS6"
 }
